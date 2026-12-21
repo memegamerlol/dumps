@@ -1,0 +1,10654 @@
+{
+  "website": {
+    "url": "https://www.clickcookies.com/",
+    "title": "Click Cookies – Idle Cookie Clicker Web Game"
+  },
+  "elements": [
+    {
+      "tag": "HTML",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "lang",
+          "en"
+        ]
+      ]
+    },
+    {
+      "tag": "HEAD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "async",
+          ""
+        ],
+        [
+          "src",
+          "https://www.googletagmanager.com/gtag/js?id=G-SF69M360L7"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "charset",
+          "UTF-8"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "viewport"
+        ],
+        [
+          "content",
+          "width=device-width, initial-scale=1.0"
+        ]
+      ]
+    },
+    {
+      "tag": "TITLE",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "description"
+        ],
+        [
+          "content",
+          "Play Click Cookies, the free idle clicker game where cookies fall from the sky! Buy Auto Bakers, unlock 21 cookie types, and become the Cookie King. No download required."
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "keywords"
+        ],
+        [
+          "content",
+          "click cookies, cookie clicking game, cookie clicker, falling cookies game, browser game, free online game, cookie game, click game, casual game"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "author"
+        ],
+        [
+          "content",
+          "www.clickcookies.com"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "robots"
+        ],
+        [
+          "content",
+          "index, follow"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "canonical"
+        ],
+        [
+          "href",
+          "https://www.clickcookies.com/"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "property",
+          "og:title"
+        ],
+        [
+          "content",
+          "Click Cookies — Idle Cookie Clicker Game | Unblocked"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "property",
+          "og:description"
+        ],
+        [
+          "content",
+          "Catch falling cookies, collect 20+ cookie types, unlock upgrades and earn achievements. Play free now!"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "property",
+          "og:type"
+        ],
+        [
+          "content",
+          "website"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "property",
+          "og:url"
+        ],
+        [
+          "content",
+          "https://www.clickcookies.com/"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "property",
+          "og:image"
+        ],
+        [
+          "content",
+          "https://www.clickcookies.com/images/og-image.png"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "twitter:card"
+        ],
+        [
+          "content",
+          "summary_large_image"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "twitter:title"
+        ],
+        [
+          "content",
+          "Click Cookies — Idle Cookie Clicker Game | Unblocked"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "twitter:description"
+        ],
+        [
+          "content",
+          "Catch falling cookies, earn points, and become the ultimate Cookie King!"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "icon"
+        ],
+        [
+          "type",
+          "image/png"
+        ],
+        [
+          "sizes",
+          "32x32"
+        ],
+        [
+          "href",
+          "/favicon.png"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "stylesheet"
+        ],
+        [
+          "href",
+          "/css/style.css"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "type",
+          "application/ld+json"
+        ]
+      ]
+    },
+    {
+      "tag": "BODY",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "HEADER",
+      "id": "site-header",
+      "classes": "site-header scrolled",
+      "attributes": [
+        [
+          "class",
+          "site-header scrolled"
+        ],
+        [
+          "id",
+          "site-header"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "header-inner",
+      "attributes": [
+        [
+          "class",
+          "header-inner"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "header-logo",
+      "attributes": [
+        [
+          "class",
+          "header-logo"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "logo-link",
+      "attributes": [
+        [
+          "href",
+          "/"
+        ],
+        [
+          "class",
+          "logo-link"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "logo-icon",
+      "attributes": [
+        [
+          "class",
+          "logo-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "logo-text",
+      "attributes": [
+        [
+          "class",
+          "logo-text"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "logo-accent",
+      "attributes": [
+        [
+          "class",
+          "logo-accent"
+        ]
+      ]
+    },
+    {
+      "tag": "NAV",
+      "id": "header-nav",
+      "classes": "header-nav",
+      "attributes": [
+        [
+          "class",
+          "header-nav"
+        ],
+        [
+          "id",
+          "header-nav"
+        ]
+      ]
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "nav-list",
+      "attributes": [
+        [
+          "class",
+          "nav-list"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "nav-link",
+      "attributes": [
+        [
+          "href",
+          "/#game"
+        ],
+        [
+          "class",
+          "nav-link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "nav-link",
+      "attributes": [
+        [
+          "href",
+          "/#how-to-play"
+        ],
+        [
+          "class",
+          "nav-link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "nav-link",
+      "attributes": [
+        [
+          "href",
+          "/#cookie-types"
+        ],
+        [
+          "class",
+          "nav-link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "nav-link",
+      "attributes": [
+        [
+          "href",
+          "/#upgrades"
+        ],
+        [
+          "class",
+          "nav-link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "nav-link",
+      "attributes": [
+        [
+          "href",
+          "/2048-cupcakes"
+        ],
+        [
+          "class",
+          "nav-link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "nav-link",
+      "attributes": [
+        [
+          "href",
+          "/2048-cookies"
+        ],
+        [
+          "class",
+          "nav-link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "nav-link",
+      "attributes": [
+        [
+          "href",
+          "/spin-the-wheel"
+        ],
+        [
+          "class",
+          "nav-link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "nav-link",
+      "attributes": [
+        [
+          "href",
+          "/blog"
+        ],
+        [
+          "class",
+          "nav-link"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "levelup-banner",
+      "classes": "levelup-banner",
+      "attributes": [
+        [
+          "class",
+          "levelup-banner"
+        ],
+        [
+          "id",
+          "levelup-banner"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "game",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "game"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-container",
+      "attributes": [
+        [
+          "class",
+          "game-container"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-header reveal visible",
+      "attributes": [
+        [
+          "class",
+          "game-header reveal visible"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-tag",
+      "attributes": [
+        [
+          "class",
+          "section-tag"
+        ]
+      ]
+    },
+    {
+      "tag": "H1",
+      "id": "",
+      "classes": "section-title",
+      "attributes": [
+        [
+          "class",
+          "section-title"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "section-sub",
+      "attributes": [
+        [
+          "class",
+          "section-sub"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-layout reveal visible",
+      "attributes": [
+        [
+          "class",
+          "game-layout reveal visible"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-arena-wrap",
+      "attributes": [
+        [
+          "class",
+          "game-arena-wrap"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "arena-top-bar",
+      "attributes": [
+        [
+          "class",
+          "arena-top-bar"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "arena-title",
+      "attributes": [
+        [
+          "class",
+          "arena-title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "arena-controls",
+      "attributes": [
+        [
+          "class",
+          "arena-controls"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "start-btn",
+      "classes": "btn-game btn-start",
+      "attributes": [
+        [
+          "class",
+          "btn-game btn-start"
+        ],
+        [
+          "id",
+          "start-btn"
+        ],
+        [
+          "onclick",
+          "CookieGame.startGame()"
+        ],
+        [
+          "style",
+          "display: none;"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "pause-btn",
+      "classes": "btn-game btn-pause",
+      "attributes": [
+        [
+          "class",
+          "btn-game btn-pause"
+        ],
+        [
+          "id",
+          "pause-btn"
+        ],
+        [
+          "onclick",
+          "CookieGame.pauseGame()"
+        ],
+        [
+          "style",
+          "display: inline-flex;"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "btn-game btn-reset",
+      "attributes": [
+        [
+          "class",
+          "btn-game btn-reset"
+        ],
+        [
+          "onclick",
+          "CookieGame.resetGame()"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "game-area",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "game-area"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "game-start-overlay",
+      "classes": "game-start-overlay",
+      "attributes": [
+        [
+          "class",
+          "game-start-overlay"
+        ],
+        [
+          "id",
+          "game-start-overlay"
+        ],
+        [
+          "style",
+          "opacity: 0; transition: opacity 0.4s; display: none;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "big-emoji",
+      "attributes": [
+        [
+          "class",
+          "big-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "combo-display",
+      "classes": "combo-display",
+      "attributes": [
+        [
+          "class",
+          "combo-display"
+        ],
+        [
+          "id",
+          "combo-display"
+        ],
+        [
+          "style",
+          "opacity: 0;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "falling-cookie rarity-common",
+      "attributes": [
+        [
+          "class",
+          "falling-cookie rarity-common"
+        ],
+        [
+          "style",
+          "position: absolute; left: 649.986px; top: 228.769px; width: 50.5px; height: 50.5px; cursor: pointer; user-select: none; z-index: 10; transition: transform 0.05s; filter: drop-shadow(rgba(92, 51, 23, 0.533) 0px 2px 6px); transform: rotate(-1.65763rad);"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "images/chocolate-chip.png"
+        ],
+        [
+          "alt",
+          "Chocolate Chip"
+        ],
+        [
+          "style",
+          "width:100%;height:100%;object-fit:contain;pointer-events:none;border-radius:50%;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "style",
+          "position: absolute; left: 588.885px; top: 450px; color: rgb(255, 107, 107); font-size: 12px; font-weight: 700; pointer-events: none; z-index: 100; opacity: 0; transition: opacity 0.5s;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-sidebar",
+      "attributes": [
+        [
+          "class",
+          "game-sidebar"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-tabs",
+      "attributes": [
+        [
+          "class",
+          "game-tabs"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "game-tab active",
+      "attributes": [
+        [
+          "class",
+          "game-tab active"
+        ],
+        [
+          "data-tab",
+          "upgrades-panel-wrap"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "game-tab",
+      "attributes": [
+        [
+          "class",
+          "game-tab"
+        ],
+        [
+          "data-tab",
+          "achievements-panel-wrap"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "game-tab",
+      "attributes": [
+        [
+          "class",
+          "game-tab"
+        ],
+        [
+          "data-tab",
+          "catalogue-panel-wrap"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "game-tab",
+      "attributes": [
+        [
+          "class",
+          "game-tab"
+        ],
+        [
+          "data-tab",
+          "leaderboard-panel-wrap"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "upgrades-panel-wrap",
+      "classes": "tab-panel active",
+      "attributes": [
+        [
+          "class",
+          "tab-panel active"
+        ],
+        [
+          "id",
+          "upgrades-panel-wrap"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "upgrades-panel",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "upgrades-panel"
+        ],
+        [
+          "style",
+          "display:flex;flex-direction:column;gap:8px;max-height:400px;overflow-y:auto;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-card  ",
+      "attributes": [
+        [
+          "class",
+          "upgrade-card  "
+        ],
+        [
+          "onclick",
+          "CookieGame.buyUpgrade('bigger_clicks')"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "upgrade-icon",
+      "attributes": [
+        [
+          "class",
+          "upgrade-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-info",
+      "attributes": [
+        [
+          "class",
+          "upgrade-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-name",
+      "attributes": [
+        [
+          "class",
+          "upgrade-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-desc",
+      "attributes": [
+        [
+          "class",
+          "upgrade-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-level",
+      "attributes": [
+        [
+          "class",
+          "upgrade-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-cost",
+      "attributes": [
+        [
+          "class",
+          "upgrade-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-card  ",
+      "attributes": [
+        [
+          "class",
+          "upgrade-card  "
+        ],
+        [
+          "onclick",
+          "CookieGame.buyUpgrade('faster_fall')"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "upgrade-icon",
+      "attributes": [
+        [
+          "class",
+          "upgrade-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-info",
+      "attributes": [
+        [
+          "class",
+          "upgrade-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-name",
+      "attributes": [
+        [
+          "class",
+          "upgrade-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-desc",
+      "attributes": [
+        [
+          "class",
+          "upgrade-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-level",
+      "attributes": [
+        [
+          "class",
+          "upgrade-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-cost",
+      "attributes": [
+        [
+          "class",
+          "upgrade-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-card  ",
+      "attributes": [
+        [
+          "class",
+          "upgrade-card  "
+        ],
+        [
+          "onclick",
+          "CookieGame.buyUpgrade('magnet')"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "upgrade-icon",
+      "attributes": [
+        [
+          "class",
+          "upgrade-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-info",
+      "attributes": [
+        [
+          "class",
+          "upgrade-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-name",
+      "attributes": [
+        [
+          "class",
+          "upgrade-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-desc",
+      "attributes": [
+        [
+          "class",
+          "upgrade-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-level",
+      "attributes": [
+        [
+          "class",
+          "upgrade-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-cost",
+      "attributes": [
+        [
+          "class",
+          "upgrade-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-card  ",
+      "attributes": [
+        [
+          "class",
+          "upgrade-card  "
+        ],
+        [
+          "onclick",
+          "CookieGame.buyUpgrade('double_points')"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "upgrade-icon",
+      "attributes": [
+        [
+          "class",
+          "upgrade-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-info",
+      "attributes": [
+        [
+          "class",
+          "upgrade-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-name",
+      "attributes": [
+        [
+          "class",
+          "upgrade-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-desc",
+      "attributes": [
+        [
+          "class",
+          "upgrade-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-level",
+      "attributes": [
+        [
+          "class",
+          "upgrade-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-cost",
+      "attributes": [
+        [
+          "class",
+          "upgrade-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-card  ",
+      "attributes": [
+        [
+          "class",
+          "upgrade-card  "
+        ],
+        [
+          "onclick",
+          "CookieGame.buyUpgrade('slow_fall')"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "upgrade-icon",
+      "attributes": [
+        [
+          "class",
+          "upgrade-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-info",
+      "attributes": [
+        [
+          "class",
+          "upgrade-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-name",
+      "attributes": [
+        [
+          "class",
+          "upgrade-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-desc",
+      "attributes": [
+        [
+          "class",
+          "upgrade-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-level",
+      "attributes": [
+        [
+          "class",
+          "upgrade-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-cost",
+      "attributes": [
+        [
+          "class",
+          "upgrade-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-card  ",
+      "attributes": [
+        [
+          "class",
+          "upgrade-card  "
+        ],
+        [
+          "onclick",
+          "CookieGame.buyUpgrade('bonus_cookies')"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "upgrade-icon",
+      "attributes": [
+        [
+          "class",
+          "upgrade-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-info",
+      "attributes": [
+        [
+          "class",
+          "upgrade-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-name",
+      "attributes": [
+        [
+          "class",
+          "upgrade-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-desc",
+      "attributes": [
+        [
+          "class",
+          "upgrade-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-level",
+      "attributes": [
+        [
+          "class",
+          "upgrade-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-cost",
+      "attributes": [
+        [
+          "class",
+          "upgrade-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-card  ",
+      "attributes": [
+        [
+          "class",
+          "upgrade-card  "
+        ],
+        [
+          "onclick",
+          "CookieGame.buyUpgrade('golden_touch')"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "upgrade-icon",
+      "attributes": [
+        [
+          "class",
+          "upgrade-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-info",
+      "attributes": [
+        [
+          "class",
+          "upgrade-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-name",
+      "attributes": [
+        [
+          "class",
+          "upgrade-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-desc",
+      "attributes": [
+        [
+          "class",
+          "upgrade-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-level",
+      "attributes": [
+        [
+          "class",
+          "upgrade-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-cost",
+      "attributes": [
+        [
+          "class",
+          "upgrade-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-card  ",
+      "attributes": [
+        [
+          "class",
+          "upgrade-card  "
+        ],
+        [
+          "onclick",
+          "CookieGame.buyUpgrade('time_freeze')"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "upgrade-icon",
+      "attributes": [
+        [
+          "class",
+          "upgrade-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-info",
+      "attributes": [
+        [
+          "class",
+          "upgrade-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-name",
+      "attributes": [
+        [
+          "class",
+          "upgrade-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-desc",
+      "attributes": [
+        [
+          "class",
+          "upgrade-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-level",
+      "attributes": [
+        [
+          "class",
+          "upgrade-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-cost",
+      "attributes": [
+        [
+          "class",
+          "upgrade-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-card  ",
+      "attributes": [
+        [
+          "class",
+          "upgrade-card  "
+        ],
+        [
+          "onclick",
+          "CookieGame.buyUpgrade('multiplier_x3')"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "upgrade-icon",
+      "attributes": [
+        [
+          "class",
+          "upgrade-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-info",
+      "attributes": [
+        [
+          "class",
+          "upgrade-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-name",
+      "attributes": [
+        [
+          "class",
+          "upgrade-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-desc",
+      "attributes": [
+        [
+          "class",
+          "upgrade-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-level",
+      "attributes": [
+        [
+          "class",
+          "upgrade-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-cost",
+      "attributes": [
+        [
+          "class",
+          "upgrade-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-card  ",
+      "attributes": [
+        [
+          "class",
+          "upgrade-card  "
+        ],
+        [
+          "onclick",
+          "CookieGame.buyUpgrade('auto_click')"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "upgrade-icon",
+      "attributes": [
+        [
+          "class",
+          "upgrade-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-info",
+      "attributes": [
+        [
+          "class",
+          "upgrade-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-name",
+      "attributes": [
+        [
+          "class",
+          "upgrade-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-desc",
+      "attributes": [
+        [
+          "class",
+          "upgrade-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-level",
+      "attributes": [
+        [
+          "class",
+          "upgrade-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-cost",
+      "attributes": [
+        [
+          "class",
+          "upgrade-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "achievements-panel-wrap",
+      "classes": "tab-panel",
+      "attributes": [
+        [
+          "class",
+          "tab-panel"
+        ],
+        [
+          "id",
+          "achievements-panel-wrap"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "achievements-panel",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "achievements-panel"
+        ],
+        [
+          "style",
+          "display:flex;flex-direction:column;gap:8px;max-height:400px;overflow-y:auto;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card earned",
+      "attributes": [
+        [
+          "class",
+          "achievement-card earned"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievement-card locked",
+      "attributes": [
+        [
+          "class",
+          "achievement-card locked"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "ach-icon",
+      "attributes": [
+        [
+          "class",
+          "ach-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-info",
+      "attributes": [
+        [
+          "class",
+          "ach-info"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-name",
+      "attributes": [
+        [
+          "class",
+          "ach-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-desc",
+      "attributes": [
+        [
+          "class",
+          "ach-desc"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "catalogue-panel-wrap",
+      "classes": "tab-panel",
+      "attributes": [
+        [
+          "class",
+          "tab-panel"
+        ],
+        [
+          "id",
+          "catalogue-panel-wrap"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "cookie-catalogue",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "cookie-catalogue"
+        ],
+        [
+          "style",
+          "display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-height:400px;overflow-y:auto;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-common",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-common"
+        ],
+        [
+          "style",
+          "--cookie-color:#D2691E"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#78c879"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-common",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-common"
+        ],
+        [
+          "style",
+          "--cookie-color:#5C3317"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#78c879"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-common",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-common"
+        ],
+        [
+          "style",
+          "--cookie-color:#FFD700"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#78c879"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-common",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-common"
+        ],
+        [
+          "style",
+          "--cookie-color:#C8A96E"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#78c879"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-common",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-common"
+        ],
+        [
+          "style",
+          "--cookie-color:#A0785A"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#78c879"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-uncommon",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-uncommon"
+        ],
+        [
+          "style",
+          "--cookie-color:#F4A460"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#5b9cf6"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-uncommon",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-uncommon"
+        ],
+        [
+          "style",
+          "--cookie-color:#FFF8DC"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#5b9cf6"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-uncommon",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-uncommon"
+        ],
+        [
+          "style",
+          "--cookie-color:#8B4513"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#5b9cf6"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-uncommon",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-uncommon"
+        ],
+        [
+          "style",
+          "--cookie-color:#FFB6C1"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#5b9cf6"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-uncommon",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-uncommon"
+        ],
+        [
+          "style",
+          "--cookie-color:#FFF44F"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#5b9cf6"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-rare",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-rare"
+        ],
+        [
+          "style",
+          "--cookie-color:#FF6B9D"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#a855f7"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-rare",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-rare"
+        ],
+        [
+          "style",
+          "--cookie-color:#FF69B4"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#a855f7"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-rare",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-rare"
+        ],
+        [
+          "style",
+          "--cookie-color:#3D0C02"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#a855f7"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-epic",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-epic"
+        ],
+        [
+          "style",
+          "--cookie-color:#1a0533"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#f59e0b"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-epic",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-epic"
+        ],
+        [
+          "style",
+          "--cookie-color:#E0B0FF"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#f59e0b"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-epic",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-epic"
+        ],
+        [
+          "style",
+          "--cookie-color:#FF4500"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#f59e0b"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-legendary",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-legendary"
+        ],
+        [
+          "style",
+          "--cookie-color:#B9F2FF"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#ef4444"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-legendary",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-legendary"
+        ],
+        [
+          "style",
+          "--cookie-color:#FFD700"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#ef4444"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-legendary",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-legendary"
+        ],
+        [
+          "style",
+          "--cookie-color:#9B59B6"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#ef4444"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-mythic",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-mythic"
+        ],
+        [
+          "style",
+          "--cookie-color:#0a0a0a"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#ff00ff"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "catalogue-card rarity-border-mythic",
+      "attributes": [
+        [
+          "class",
+          "catalogue-card rarity-border-mythic"
+        ],
+        [
+          "style",
+          "--cookie-color:#FF00FF"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-emoji",
+      "attributes": [
+        [
+          "class",
+          "cat-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-name",
+      "attributes": [
+        [
+          "class",
+          "cat-name"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-rarity",
+      "attributes": [
+        [
+          "class",
+          "cat-rarity"
+        ],
+        [
+          "style",
+          "color:#ff00ff"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-pts",
+      "attributes": [
+        [
+          "class",
+          "cat-pts"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cat-level",
+      "attributes": [
+        [
+          "class",
+          "cat-level"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "leaderboard-panel-wrap",
+      "classes": "tab-panel",
+      "attributes": [
+        [
+          "class",
+          "tab-panel"
+        ],
+        [
+          "id",
+          "leaderboard-panel-wrap"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "leaderboard-panel",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "leaderboard-panel"
+        ],
+        [
+          "style",
+          "background:var(--white);border-radius:var(--radius-sm);overflow:hidden;box-shadow:var(--shadow);"
+        ]
+      ]
+    },
+    {
+      "tag": "TABLE",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "style",
+          "width:100%;border-collapse:collapse;"
+        ]
+      ]
+    },
+    {
+      "tag": "THEAD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TR",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TH",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "style",
+          "background:linear-gradient(90deg,var(--candy-pink),var(--candy-purple));color:#fff;padding:8px 10px;font-size:.78rem;text-align:left;"
+        ]
+      ]
+    },
+    {
+      "tag": "TH",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "style",
+          "background:linear-gradient(90deg,var(--candy-pink),var(--candy-purple));color:#fff;padding:8px 10px;font-size:.78rem;text-align:left;"
+        ]
+      ]
+    },
+    {
+      "tag": "TH",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "style",
+          "background:linear-gradient(90deg,var(--candy-pink),var(--candy-purple));color:#fff;padding:8px 10px;font-size:.78rem;text-align:left;"
+        ]
+      ]
+    },
+    {
+      "tag": "TH",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "style",
+          "background:linear-gradient(90deg,var(--candy-pink),var(--candy-purple));color:#fff;padding:8px 10px;font-size:.78rem;text-align:left;"
+        ]
+      ]
+    },
+    {
+      "tag": "TBODY",
+      "id": "leaderboard-body",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "leaderboard-body"
+        ]
+      ]
+    },
+    {
+      "tag": "TR",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "class",
+          ""
+        ]
+      ]
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TR",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "class",
+          ""
+        ]
+      ]
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TR",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "class",
+          ""
+        ]
+      ]
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TR",
+      "id": "",
+      "classes": "my-row",
+      "attributes": [
+        [
+          "class",
+          "my-row"
+        ]
+      ]
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-stats-bar reveal",
+      "attributes": [
+        [
+          "class",
+          "game-stats-bar reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "stat-box highlight",
+      "attributes": [
+        [
+          "class",
+          "stat-box highlight"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "stat-label",
+      "attributes": [
+        [
+          "class",
+          "stat-label"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "current-score",
+      "classes": "stat-val",
+      "attributes": [
+        [
+          "class",
+          "stat-val"
+        ],
+        [
+          "id",
+          "current-score"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "stat-box",
+      "attributes": [
+        [
+          "class",
+          "stat-box"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "stat-label",
+      "attributes": [
+        [
+          "class",
+          "stat-label"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "total-score",
+      "classes": "stat-val",
+      "attributes": [
+        [
+          "class",
+          "stat-val"
+        ],
+        [
+          "id",
+          "total-score"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "stat-box",
+      "attributes": [
+        [
+          "class",
+          "stat-box"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "stat-label",
+      "attributes": [
+        [
+          "class",
+          "stat-label"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "caught-count",
+      "classes": "stat-val",
+      "attributes": [
+        [
+          "class",
+          "stat-val"
+        ],
+        [
+          "id",
+          "caught-count"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "stat-box",
+      "attributes": [
+        [
+          "class",
+          "stat-box"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "stat-label",
+      "attributes": [
+        [
+          "class",
+          "stat-label"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "total-clicks",
+      "classes": "stat-val",
+      "attributes": [
+        [
+          "class",
+          "stat-val"
+        ],
+        [
+          "id",
+          "total-clicks"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "stat-box",
+      "attributes": [
+        [
+          "class",
+          "stat-box"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "stat-label",
+      "attributes": [
+        [
+          "class",
+          "stat-label"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "missed-count",
+      "classes": "stat-val",
+      "attributes": [
+        [
+          "class",
+          "stat-val"
+        ],
+        [
+          "id",
+          "missed-count"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "level-bar-wrap reveal",
+      "attributes": [
+        [
+          "class",
+          "level-bar-wrap reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "level-bar-top",
+      "attributes": [
+        [
+          "class",
+          "level-bar-top"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "level-name",
+      "classes": "level-name",
+      "attributes": [
+        [
+          "class",
+          "level-name"
+        ],
+        [
+          "id",
+          "level-name"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "level-badge",
+      "attributes": [
+        [
+          "class",
+          "level-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "level-num",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "level-num"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "level-track",
+      "attributes": [
+        [
+          "class",
+          "level-track"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "level-progress",
+      "classes": "level-fill",
+      "attributes": [
+        [
+          "class",
+          "level-fill"
+        ],
+        [
+          "id",
+          "level-progress"
+        ],
+        [
+          "style",
+          "width: 1.5%;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "level-next",
+      "attributes": [
+        [
+          "class",
+          "level-next"
+        ]
+      ]
+    },
+    {
+      "tag": "STRONG",
+      "id": "next-level-score",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "next-level-score"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "how-to-play",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "how-to-play"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-inner",
+      "attributes": [
+        [
+          "class",
+          "section-inner"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "text-center reveal",
+      "attributes": [
+        [
+          "class",
+          "text-center reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-tag",
+      "attributes": [
+        [
+          "class",
+          "section-tag"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "section-title",
+      "attributes": [
+        [
+          "class",
+          "section-title"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "section-sub",
+      "attributes": [
+        [
+          "class",
+          "section-sub"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "steps-grid",
+      "attributes": [
+        [
+          "class",
+          "steps-grid"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "step-card reveal",
+      "attributes": [
+        [
+          "class",
+          "step-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-num",
+      "attributes": [
+        [
+          "class",
+          "step-num"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-icon",
+      "attributes": [
+        [
+          "class",
+          "step-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "step-card reveal",
+      "attributes": [
+        [
+          "class",
+          "step-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-num",
+      "attributes": [
+        [
+          "class",
+          "step-num"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-icon",
+      "attributes": [
+        [
+          "class",
+          "step-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "step-card reveal",
+      "attributes": [
+        [
+          "class",
+          "step-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-num",
+      "attributes": [
+        [
+          "class",
+          "step-num"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-icon",
+      "attributes": [
+        [
+          "class",
+          "step-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "step-card reveal",
+      "attributes": [
+        [
+          "class",
+          "step-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-num",
+      "attributes": [
+        [
+          "class",
+          "step-num"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-icon",
+      "attributes": [
+        [
+          "class",
+          "step-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "step-card reveal",
+      "attributes": [
+        [
+          "class",
+          "step-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-num",
+      "attributes": [
+        [
+          "class",
+          "step-num"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-icon",
+      "attributes": [
+        [
+          "class",
+          "step-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "step-card reveal",
+      "attributes": [
+        [
+          "class",
+          "step-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-num",
+      "attributes": [
+        [
+          "class",
+          "step-num"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "step-icon",
+      "attributes": [
+        [
+          "class",
+          "step-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SECTION",
+      "id": "cookie-types",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "cookie-types"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-inner",
+      "attributes": [
+        [
+          "class",
+          "section-inner"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "text-center reveal",
+      "attributes": [
+        [
+          "class",
+          "text-center reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-tag",
+      "attributes": [
+        [
+          "class",
+          "section-tag"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "section-title",
+      "attributes": [
+        [
+          "class",
+          "section-title"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "section-sub",
+      "attributes": [
+        [
+          "class",
+          "section-sub"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookies-showcase reveal",
+      "attributes": [
+        [
+          "class",
+          "cookies-showcase reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/classic-cookie.png"
+        ],
+        [
+          "alt",
+          "Classic Cookie"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill common",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill common"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/chocolate-chip.png"
+        ],
+        [
+          "alt",
+          "Chocolate Chip"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill common",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill common"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/sugar-cookie.png"
+        ],
+        [
+          "alt",
+          "Sugar Cookie"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill common",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill common"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/peanut-butter.png"
+        ],
+        [
+          "alt",
+          "Peanut Butter"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill common",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill common"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/oatmeal-raisin.png"
+        ],
+        [
+          "alt",
+          "Oatmeal Raisin"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill common",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill common"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/snickerdoodle.png"
+        ],
+        [
+          "alt",
+          "Snickerdoodle"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill uncommon",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill uncommon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/coconut-macaron.png"
+        ],
+        [
+          "alt",
+          "Coconut Macaroon"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill uncommon",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill uncommon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/gingerbread.png"
+        ],
+        [
+          "alt",
+          "Gingerbread"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill uncommon",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill uncommon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/french-macaron.png"
+        ],
+        [
+          "alt",
+          "French Macaron"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill uncommon",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill uncommon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/lemon-drizzle.png"
+        ],
+        [
+          "alt",
+          "Lemon Drizzle"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill uncommon",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill uncommon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/rainbow-cookie.png"
+        ],
+        [
+          "alt",
+          "Rainbow Cookie"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill rare",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill rare"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/sprinkle-explosion.png"
+        ],
+        [
+          "alt",
+          "Sprinkle Explosion"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill rare",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill rare"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/chocolate-lava.png"
+        ],
+        [
+          "alt",
+          "Chocolate Lava"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill rare",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill rare"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/galaxy-cookie.png"
+        ],
+        [
+          "alt",
+          "Galaxy Cookie"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill epic",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill epic"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/unicorn-cookie.png"
+        ],
+        [
+          "alt",
+          "Unicorn Cookie"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill epic",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill epic"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "images/dragon-cookie.png"
+        ],
+        [
+          "alt",
+          "Dragon Cookie"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill epic",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill epic"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/diamond-cookie.png"
+        ],
+        [
+          "alt",
+          "Diamond Cookie"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill legendary",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill legendary"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/golden-cookie.png"
+        ],
+        [
+          "alt",
+          "Golden Cookie"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill legendary",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill legendary"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/cosmic-cookie.png"
+        ],
+        [
+          "alt",
+          "Cosmic Cookie"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill legendary",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill legendary"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/void-cookie.png"
+        ],
+        [
+          "alt",
+          "Void Cookie"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill mythic",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill mythic"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cookie-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "cookie-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "cookie-big",
+      "attributes": [
+        [
+          "src",
+          "/images/infinity-cookie.png"
+        ],
+        [
+          "alt",
+          "Infinity Cookie"
+        ],
+        [
+          "class",
+          "cookie-big"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rarity-pill mythic",
+      "attributes": [
+        [
+          "class",
+          "rarity-pill mythic"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pts-badge",
+      "attributes": [
+        [
+          "class",
+          "pts-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "features",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "features"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-inner",
+      "attributes": [
+        [
+          "class",
+          "section-inner"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "text-center reveal",
+      "attributes": [
+        [
+          "class",
+          "text-center reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-tag",
+      "attributes": [
+        [
+          "class",
+          "section-tag"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "section-title",
+      "attributes": [
+        [
+          "class",
+          "section-title"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "section-sub",
+      "attributes": [
+        [
+          "class",
+          "section-sub"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "features-grid",
+      "attributes": [
+        [
+          "class",
+          "features-grid"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-card reveal",
+      "attributes": [
+        [
+          "class",
+          "feature-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-icon-wrap",
+      "attributes": [
+        [
+          "class",
+          "feature-icon-wrap"
+        ],
+        [
+          "style",
+          "background:linear-gradient(135deg,#FFE0EC,#FFCCE0)"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-card reveal",
+      "attributes": [
+        [
+          "class",
+          "feature-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-icon-wrap",
+      "attributes": [
+        [
+          "class",
+          "feature-icon-wrap"
+        ],
+        [
+          "style",
+          "background:linear-gradient(135deg,#E0F0FF,#CCE4FF)"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-card reveal",
+      "attributes": [
+        [
+          "class",
+          "feature-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-icon-wrap",
+      "attributes": [
+        [
+          "class",
+          "feature-icon-wrap"
+        ],
+        [
+          "style",
+          "background:linear-gradient(135deg,#E8FFE0,#D4FFCC)"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-card reveal",
+      "attributes": [
+        [
+          "class",
+          "feature-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-icon-wrap",
+      "attributes": [
+        [
+          "class",
+          "feature-icon-wrap"
+        ],
+        [
+          "style",
+          "background:linear-gradient(135deg,#FFF5E0,#FFEBCC)"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-card reveal",
+      "attributes": [
+        [
+          "class",
+          "feature-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-icon-wrap",
+      "attributes": [
+        [
+          "class",
+          "feature-icon-wrap"
+        ],
+        [
+          "style",
+          "background:linear-gradient(135deg,#F5E0FF,#EBD0FF)"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-card reveal",
+      "attributes": [
+        [
+          "class",
+          "feature-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-icon-wrap",
+      "attributes": [
+        [
+          "class",
+          "feature-icon-wrap"
+        ],
+        [
+          "style",
+          "background:linear-gradient(135deg,#FFE0E0,#FFD0D0)"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-card reveal",
+      "attributes": [
+        [
+          "class",
+          "feature-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-icon-wrap",
+      "attributes": [
+        [
+          "class",
+          "feature-icon-wrap"
+        ],
+        [
+          "style",
+          "background:linear-gradient(135deg,#E0FFF5,#CCFFF0)"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-card reveal",
+      "attributes": [
+        [
+          "class",
+          "feature-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-icon-wrap",
+      "attributes": [
+        [
+          "class",
+          "feature-icon-wrap"
+        ],
+        [
+          "style",
+          "background:linear-gradient(135deg,#FFFBE0,#FFF5C0)"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-card reveal",
+      "attributes": [
+        [
+          "class",
+          "feature-card reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "feature-icon-wrap",
+      "attributes": [
+        [
+          "class",
+          "feature-icon-wrap"
+        ],
+        [
+          "style",
+          "background:linear-gradient(135deg,#FFE8E0,#FFD8C8)"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SECTION",
+      "id": "upgrades",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "upgrades"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-inner",
+      "attributes": [
+        [
+          "class",
+          "section-inner"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "text-center reveal",
+      "attributes": [
+        [
+          "class",
+          "text-center reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-tag",
+      "attributes": [
+        [
+          "class",
+          "section-tag"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "section-title",
+      "attributes": [
+        [
+          "class",
+          "section-title"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "section-sub",
+      "attributes": [
+        [
+          "class",
+          "section-sub"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrades-showcase reveal",
+      "attributes": [
+        [
+          "class",
+          "upgrades-showcase reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "upgrade-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-icon",
+      "attributes": [
+        [
+          "class",
+          "ug-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-cost",
+      "attributes": [
+        [
+          "class",
+          "ug-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "upgrade-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-icon",
+      "attributes": [
+        [
+          "class",
+          "ug-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-cost",
+      "attributes": [
+        [
+          "class",
+          "ug-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "upgrade-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-icon",
+      "attributes": [
+        [
+          "class",
+          "ug-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-cost",
+      "attributes": [
+        [
+          "class",
+          "ug-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "upgrade-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-icon",
+      "attributes": [
+        [
+          "class",
+          "ug-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-cost",
+      "attributes": [
+        [
+          "class",
+          "ug-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "upgrade-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-icon",
+      "attributes": [
+        [
+          "class",
+          "ug-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-cost",
+      "attributes": [
+        [
+          "class",
+          "ug-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "upgrade-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-icon",
+      "attributes": [
+        [
+          "class",
+          "ug-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-cost",
+      "attributes": [
+        [
+          "class",
+          "ug-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "upgrade-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-icon",
+      "attributes": [
+        [
+          "class",
+          "ug-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-cost",
+      "attributes": [
+        [
+          "class",
+          "ug-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "upgrade-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-icon",
+      "attributes": [
+        [
+          "class",
+          "ug-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-cost",
+      "attributes": [
+        [
+          "class",
+          "ug-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "upgrade-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-icon",
+      "attributes": [
+        [
+          "class",
+          "ug-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-cost",
+      "attributes": [
+        [
+          "class",
+          "ug-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "upgrade-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "upgrade-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-icon",
+      "attributes": [
+        [
+          "class",
+          "ug-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ug-cost",
+      "attributes": [
+        [
+          "class",
+          "ug-cost"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "achievements",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "achievements"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-inner",
+      "attributes": [
+        [
+          "class",
+          "section-inner"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "text-center reveal",
+      "attributes": [
+        [
+          "class",
+          "text-center reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-tag",
+      "attributes": [
+        [
+          "class",
+          "section-tag"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "section-title",
+      "attributes": [
+        [
+          "class",
+          "section-title"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "section-sub",
+      "attributes": [
+        [
+          "class",
+          "section-sub"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "achievements-showcase reveal",
+      "attributes": [
+        [
+          "class",
+          "achievements-showcase reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "ach-showcase-card",
+      "attributes": [
+        [
+          "class",
+          "ach-showcase-card"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "a-icon",
+      "attributes": [
+        [
+          "class",
+          "a-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SECTION",
+      "id": "leaderboard",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "leaderboard"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-inner",
+      "attributes": [
+        [
+          "class",
+          "section-inner"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "text-center reveal",
+      "attributes": [
+        [
+          "class",
+          "text-center reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-tag",
+      "attributes": [
+        [
+          "class",
+          "section-tag"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "section-title",
+      "attributes": [
+        [
+          "class",
+          "section-title"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "section-sub",
+      "attributes": [
+        [
+          "class",
+          "section-sub"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "leaderboard-table-wrap reveal",
+      "attributes": [
+        [
+          "class",
+          "leaderboard-table-wrap reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "TABLE",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "THEAD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TR",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TH",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TH",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TH",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TH",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TBODY",
+      "id": "leaderboard-body",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "leaderboard-body"
+        ]
+      ]
+    },
+    {
+      "tag": "TR",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TR",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TR",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TR",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TR",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "TD",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SECTION",
+      "id": "about-game",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "about-game"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-inner",
+      "attributes": [
+        [
+          "class",
+          "section-inner"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "about-grid",
+      "attributes": [
+        [
+          "class",
+          "about-grid"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "about-text reveal",
+      "attributes": [
+        [
+          "class",
+          "about-text reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "about-mini-badges",
+      "attributes": [
+        [
+          "class",
+          "about-mini-badges"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "about-mini-badge",
+      "attributes": [
+        [
+          "class",
+          "about-mini-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "about-mini-badge",
+      "attributes": [
+        [
+          "class",
+          "about-mini-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "about-mini-badge",
+      "attributes": [
+        [
+          "class",
+          "about-mini-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "about-mini-badge",
+      "attributes": [
+        [
+          "class",
+          "about-mini-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "about-mini-badge",
+      "attributes": [
+        [
+          "class",
+          "about-mini-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "about-mini-badge",
+      "attributes": [
+        [
+          "class",
+          "about-mini-badge"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "about-visual reveal",
+      "attributes": [
+        [
+          "class",
+          "about-visual reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "about-big-emoji",
+      "attributes": [
+        [
+          "class",
+          "about-big-emoji"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "faq",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "faq"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-inner",
+      "attributes": [
+        [
+          "class",
+          "section-inner"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "text-center reveal",
+      "attributes": [
+        [
+          "class",
+          "text-center reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-tag",
+      "attributes": [
+        [
+          "class",
+          "section-tag"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "section-title",
+      "attributes": [
+        [
+          "class",
+          "section-title"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "section-sub",
+      "attributes": [
+        [
+          "class",
+          "section-sub"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-list reveal",
+      "attributes": [
+        [
+          "class",
+          "faq-list reveal"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-item",
+      "attributes": [
+        [
+          "class",
+          "faq-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-q",
+      "attributes": [
+        [
+          "class",
+          "faq-q"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "faq-arrow",
+      "attributes": [
+        [
+          "class",
+          "faq-arrow"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-a",
+      "attributes": [
+        [
+          "class",
+          "faq-a"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-item",
+      "attributes": [
+        [
+          "class",
+          "faq-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-q",
+      "attributes": [
+        [
+          "class",
+          "faq-q"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "faq-arrow",
+      "attributes": [
+        [
+          "class",
+          "faq-arrow"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-a",
+      "attributes": [
+        [
+          "class",
+          "faq-a"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-item",
+      "attributes": [
+        [
+          "class",
+          "faq-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-q",
+      "attributes": [
+        [
+          "class",
+          "faq-q"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "faq-arrow",
+      "attributes": [
+        [
+          "class",
+          "faq-arrow"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-a",
+      "attributes": [
+        [
+          "class",
+          "faq-a"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-item",
+      "attributes": [
+        [
+          "class",
+          "faq-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-q",
+      "attributes": [
+        [
+          "class",
+          "faq-q"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "faq-arrow",
+      "attributes": [
+        [
+          "class",
+          "faq-arrow"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-a",
+      "attributes": [
+        [
+          "class",
+          "faq-a"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-item",
+      "attributes": [
+        [
+          "class",
+          "faq-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-q",
+      "attributes": [
+        [
+          "class",
+          "faq-q"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "faq-arrow",
+      "attributes": [
+        [
+          "class",
+          "faq-arrow"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-a",
+      "attributes": [
+        [
+          "class",
+          "faq-a"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-item",
+      "attributes": [
+        [
+          "class",
+          "faq-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-q",
+      "attributes": [
+        [
+          "class",
+          "faq-q"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "faq-arrow",
+      "attributes": [
+        [
+          "class",
+          "faq-arrow"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-a",
+      "attributes": [
+        [
+          "class",
+          "faq-a"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-item",
+      "attributes": [
+        [
+          "class",
+          "faq-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-q",
+      "attributes": [
+        [
+          "class",
+          "faq-q"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "faq-arrow",
+      "attributes": [
+        [
+          "class",
+          "faq-arrow"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-a",
+      "attributes": [
+        [
+          "class",
+          "faq-a"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-item",
+      "attributes": [
+        [
+          "class",
+          "faq-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-q",
+      "attributes": [
+        [
+          "class",
+          "faq-q"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "faq-arrow",
+      "attributes": [
+        [
+          "class",
+          "faq-arrow"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq-a",
+      "attributes": [
+        [
+          "class",
+          "faq-a"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "cta-banner",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "cta-banner"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "btn-cta-big",
+      "attributes": [
+        [
+          "class",
+          "btn-cta-big"
+        ],
+        [
+          "onclick",
+          "document.getElementById('game').scrollIntoView({behavior:'smooth'})"
+        ]
+      ]
+    },
+    {
+      "tag": "FOOTER",
+      "id": "site-footer",
+      "classes": "site-footer",
+      "attributes": [
+        [
+          "class",
+          "site-footer"
+        ],
+        [
+          "id",
+          "site-footer"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "footer-top",
+      "attributes": [
+        [
+          "class",
+          "footer-top"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "footer-brand",
+      "attributes": [
+        [
+          "class",
+          "footer-brand"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "footer-logo",
+      "attributes": [
+        [
+          "href",
+          "/"
+        ],
+        [
+          "class",
+          "footer-logo"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "logo-icon",
+      "attributes": [
+        [
+          "class",
+          "logo-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "logo-text",
+      "attributes": [
+        [
+          "class",
+          "logo-text"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "logo-accent",
+      "attributes": [
+        [
+          "class",
+          "logo-accent"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "footer-tagline",
+      "attributes": [
+        [
+          "class",
+          "footer-tagline"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "footer-links",
+      "attributes": [
+        [
+          "class",
+          "footer-links"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "footer-col",
+      "attributes": [
+        [
+          "class",
+          "footer-col"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/#game"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/#how-to-play"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/#upgrades"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/#achievements"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "footer-col",
+      "attributes": [
+        [
+          "class",
+          "footer-col"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/#cookie-types"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/#leaderboard"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/#faq"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/#features"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/blog"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "footer-col",
+      "attributes": [
+        [
+          "class",
+          "footer-col"
+        ]
+      ]
+    },
+    {
+      "tag": "H4",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/privacy"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/terms"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/cookies"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/contact"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/about"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "footer-bottom",
+      "attributes": [
+        [
+          "class",
+          "footer-bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "footer-credit",
+      "attributes": [
+        [
+          "class",
+          "footer-credit"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/js/header.js"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/js/footer.js"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/js/game.js"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/js/ui.js"
+        ]
+      ]
+    }
+  ],
+  "buttons": [
+    {
+      "id": "start-btn",
+      "text": "▶ Start Game",
+      "html": "<button class=\"btn-game btn-start\" id=\"start-btn\" onclick=\"CookieGame.startGame()\" style=\"display: none;\">▶ Start Game</button>"
+    },
+    {
+      "id": "pause-btn",
+      "text": "⏸ Pause",
+      "html": "<button class=\"btn-game btn-pause\" id=\"pause-btn\" onclick=\"CookieGame.pauseGame()\" style=\"display: inline-flex;\">⏸ Pause</button>"
+    },
+    {
+      "id": "",
+      "text": "↺ Reset",
+      "html": "<button class=\"btn-game btn-reset\" onclick=\"CookieGame.resetGame()\">↺ Reset</button>"
+    },
+    {
+      "id": "",
+      "text": "⬆ Upgrades",
+      "html": "<button class=\"game-tab active\" data-tab=\"upgrades-panel-wrap\">⬆ Upgrades</button>"
+    },
+    {
+      "id": "",
+      "text": "🏆 Earned",
+      "html": "<button class=\"game-tab\" data-tab=\"achievements-panel-wrap\">🏆 Earned</button>"
+    },
+    {
+      "id": "",
+      "text": "📋 Cookies",
+      "html": "<button class=\"game-tab\" data-tab=\"catalogue-panel-wrap\">📋 Cookies</button>"
+    },
+    {
+      "id": "",
+      "text": "🏅 Board",
+      "html": "<button class=\"game-tab\" data-tab=\"leaderboard-panel-wrap\">🏅 Board</button>"
+    },
+    {
+      "id": "",
+      "text": "🍪 Play Click Cookies — Free!",
+      "html": "<button class=\"btn-cta-big\" onclick=\"document.getElementById('game').scrollIntoView({behavior:'smooth'})\">\n    🍪 Play Click Cookies — Free!\n  </button>"
+    }
+  ],
+  "forms": [],
+  "links": [
+    "https://www.clickcookies.com/",
+    "https://www.clickcookies.com/#game",
+    "https://www.clickcookies.com/#how-to-play",
+    "https://www.clickcookies.com/#cookie-types",
+    "https://www.clickcookies.com/#upgrades",
+    "https://www.clickcookies.com/2048-cupcakes",
+    "https://www.clickcookies.com/2048-cookies",
+    "https://www.clickcookies.com/spin-the-wheel",
+    "https://www.clickcookies.com/blog",
+    "https://www.clickcookies.com/",
+    "https://www.clickcookies.com/#game",
+    "https://www.clickcookies.com/#how-to-play",
+    "https://www.clickcookies.com/#upgrades",
+    "https://www.clickcookies.com/#achievements",
+    "https://www.clickcookies.com/#cookie-types",
+    "https://www.clickcookies.com/#leaderboard",
+    "https://www.clickcookies.com/#faq",
+    "https://www.clickcookies.com/#features",
+    "https://www.clickcookies.com/blog",
+    "https://www.clickcookies.com/privacy",
+    "https://www.clickcookies.com/terms",
+    "https://www.clickcookies.com/cookies",
+    "https://www.clickcookies.com/contact",
+    "https://www.clickcookies.com/about"
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=G-SF69M360L7",
+    "\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n  gtag('config', 'G-SF69M360L7');\n",
+    "\n  [\n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"VideoGame\",\n      \"name\": \"Click Cookies\",\n      \"url\": \"https://www.clickcookies.com/\",\n      \"description\": \"Click Cookies is a free browser-based cookie clicking game where players catch falling cookies to earn points, unlock upgrades, and achieve legendary cookie status across 10 exciting levels.\",\n      \"image\": \"/images/og-image.png\",\n      \"genre\": [\"Casual\", \"Clicker\", \"Arcade\"],\n      \"playMode\": \"SinglePlayer\",\n      \"applicationCategory\": \"Game\",\n      \"operatingSystem\": \"Web Browser\",\n      \"inLanguage\": \"en\",\n      \"isAccessibleForFree\": true,\n      \"publisher\": { \"@type\": \"Organization\", \"name\": \"www.clickcookies.com\", \"url\": \"https://www.clickcookies.com\" },\n      \"offers\": { \"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\" },\n      \"keywords\": \"cookie game, click cookies, falling cookies, clicker game\"\n    },    \n    {\n      \"@context\": \"https://schema.org\",\n      \"@type\": \"FAQPage\",\n      \"mainEnt",
+    "https://www.clickcookies.com/js/header.js",
+    "https://www.clickcookies.com/js/footer.js",
+    "https://www.clickcookies.com/js/game.js",
+    "https://www.clickcookies.com/js/ui.js"
+  ],
+  "stylesheets": [
+    "https://www.clickcookies.com/css/style.css"
+  ],
+  "network": [
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-SF69M360L7",
+      "type": "script",
+      "size": 0
+    },
+    {
+      "url": "https://www.clickcookies.com/css/style.css",
+      "type": "link",
+      "size": 8657
+    },
+    {
+      "url": "https://www.clickcookies.com/images/classic-cookie.png",
+      "type": "img",
+      "size": 12975
+    },
+    {
+      "url": "https://www.clickcookies.com/images/chocolate-chip.png",
+      "type": "img",
+      "size": 12434
+    },
+    {
+      "url": "https://www.clickcookies.com/images/sugar-cookie.png",
+      "type": "img",
+      "size": 13577
+    },
+    {
+      "url": "https://www.clickcookies.com/images/peanut-butter.png",
+      "type": "img",
+      "size": 12869
+    },
+    {
+      "url": "https://www.clickcookies.com/images/oatmeal-raisin.png",
+      "type": "img",
+      "size": 13265
+    },
+    {
+      "url": "https://www.clickcookies.com/images/snickerdoodle.png",
+      "type": "img",
+      "size": 12623
+    },
+    {
+      "url": "https://www.clickcookies.com/images/coconut-macaron.png",
+      "type": "img",
+      "size": 12554
+    },
+    {
+      "url": "https://www.clickcookies.com/images/gingerbread.png",
+      "type": "img",
+      "size": 10104
+    },
+    {
+      "url": "https://www.clickcookies.com/images/french-macaron.png",
+      "type": "img",
+      "size": 11707
+    },
+    {
+      "url": "https://www.clickcookies.com/images/sprinkle-explosion.png",
+      "type": "img",
+      "size": 13720
+    },
+    {
+      "url": "https://www.clickcookies.com/images/lemon-drizzle.png",
+      "type": "img",
+      "size": 12513
+    },
+    {
+      "url": "https://www.clickcookies.com/images/rainbow-cookie.png",
+      "type": "img",
+      "size": 12188
+    },
+    {
+      "url": "https://www.clickcookies.com/images/chocolate-lava.png",
+      "type": "img",
+      "size": 11131
+    },
+    {
+      "url": "https://www.clickcookies.com/images/galaxy-cookie.png",
+      "type": "img",
+      "size": 13567
+    },
+    {
+      "url": "https://www.clickcookies.com/images/unicorn-cookie.png",
+      "type": "img",
+      "size": 10307
+    },
+    {
+      "url": "https://www.clickcookies.com/images/dragon-cookie.png",
+      "type": "img",
+      "size": 11901
+    },
+    {
+      "url": "https://www.clickcookies.com/images/diamond-cookie.png",
+      "type": "img",
+      "size": 12851
+    },
+    {
+      "url": "https://www.clickcookies.com/images/golden-cookie.png",
+      "type": "img",
+      "size": 12695
+    },
+    {
+      "url": "https://www.clickcookies.com/images/cosmic-cookie.png",
+      "type": "img",
+      "size": 13024
+    },
+    {
+      "url": "https://www.clickcookies.com/images/void-cookie.png",
+      "type": "img",
+      "size": 10477
+    },
+    {
+      "url": "https://www.clickcookies.com/images/infinity-cookie.png",
+      "type": "img",
+      "size": 13114
+    },
+    {
+      "url": "https://www.clickcookies.com/js/header.js",
+      "type": "script",
+      "size": 1191
+    },
+    {
+      "url": "https://www.clickcookies.com/js/footer.js",
+      "type": "script",
+      "size": 1275
+    },
+    {
+      "url": "https://www.clickcookies.com/js/game.js",
+      "type": "script",
+      "size": 9907
+    },
+    {
+      "url": "https://www.clickcookies.com/js/ui.js",
+      "type": "script",
+      "size": 3280
+    },
+    {
+      "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-SF69M360L7&gtm=45je6cg1v9254978282za208zd9254978282xf1&_p=1797877060438&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&cid=108819008.1797877061&frm=0&lps=1&ngs=1&pscdl=noapi&rcb=3&sr=1280x720&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.108%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.108&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385422~125040403~125040411&sid=1797877060&sct=1&seg=0&dl=https%3A%2F%2Fwww.clickcookies.com%2F&dr=https%3A%2F%2Fwww.google.com%2F&dt=Click%20Cookies%20%E2%80%93%20Idle%20Cookie%20Clicker%20Web%20Game&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=365",
+      "type": "fetch",
+      "size": 0
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800;900&display=swap",
+      "type": "css",
+      "size": 1013
+    },
+    {
+      "url": "https://www.clickcookies.com/images/background.webp",
+      "type": "css",
+      "size": 65820
+    },
+    {
+      "url": "https://www.clickcookies.com/favicon.png",
+      "type": "other",
+      "size": 9031
+    },
+    {
+      "url": "https://www.clickcookies.com/favicon.png",
+      "type": "other",
+      "size": 300
+    },
+    {
+      "url": "https://www.clickcookies.com/css/style.css",
+      "type": "link",
+      "size": 300
+    }
+  ],
+  "backendIndicators": {
+    "frameworks": [
+      "React"
+    ],
+    "apiResources": [
+      "https://region1.google-analytics.com/g/collect?v=2&tid=G-SF69M360L7&gtm=45je6cg1v9254978282za208zd9254978282xf1&_p=1797877060438&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&cid=108819008.1797877061&frm=0&lps=1&ngs=1&pscdl=noapi&rcb=3&sr=1280x720&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.108%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.108&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385422~125040403~125040411&sid=1797877060&sct=1&seg=0&dl=https%3A%2F%2Fwww.clickcookies.com%2F&dr=https%3A%2F%2Fwww.google.com%2F&dt=Click%20Cookies%20%E2%80%93%20Idle%20Cookie%20Clicker%20Web%20Game&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=365",
+      "https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800;900&display=swap"
+    ],
+    "serverHeaders": "Not directly readable from bookmarklet; inspect your own server logs or authorized network tools"
+  },
+  "storage": {
+    "local": [
+      "cc_leaderboard",
+      "cc_save"
+    ],
+    "session": []
+  },
+  "cookies": [
+    "_ga_SF69M360L7",
+    " _ga"
+  ],
+  "globals": [
+    "window",
+    "self",
+    "document",
+    "name",
+    "location",
+    "customElements",
+    "history",
+    "navigation",
+    "locationbar",
+    "menubar",
+    "personalbar",
+    "scrollbars",
+    "statusbar",
+    "toolbar",
+    "status",
+    "closed",
+    "frames",
+    "length",
+    "top",
+    "opener",
+    "parent",
+    "frameElement",
+    "navigator",
+    "origin",
+    "external",
+    "screen",
+    "innerWidth",
+    "innerHeight",
+    "scrollX",
+    "pageXOffset",
+    "scrollY",
+    "pageYOffset",
+    "visualViewport",
+    "screenX",
+    "screenY",
+    "outerWidth",
+    "outerHeight",
+    "devicePixelRatio",
+    "onpagereveal",
+    "event",
+    "clientInformation",
+    "screenLeft",
+    "screenTop",
+    "styleMedia",
+    "onsearch",
+    "onappinstalled",
+    "onbeforeinstallprompt",
+    "onabort",
+    "onbeforeinput",
+    "onbeforematch",
+    "onbeforetoggle",
+    "onblur",
+    "oncancel",
+    "oncanplay",
+    "oncanplaythrough",
+    "onchange",
+    "onclick",
+    "onclose",
+    "oncommand",
+    "oncontentvisibilityautostatechange",
+    "oncontextlost",
+    "oncontextmenu",
+    "oncontextrestored",
+    "oncuechange",
+    "ondblclick",
+    "ondrag",
+    "ondragend",
+    "ondragenter",
+    "ondragleave",
+    "ondragover",
+    "ondragstart",
+    "ondrop",
+    "ondurationchange",
+    "onemptied",
+    "onended",
+    "onerror",
+    "onfocus",
+    "onformdata",
+    "oninput",
+    "oninvalid",
+    "onkeydown",
+    "onkeypress",
+    "onkeyup",
+    "onload",
+    "onloadeddata",
+    "onloadedmetadata",
+    "onloadstart",
+    "onmousedown",
+    "onmouseenter",
+    "onmouseleave",
+    "onmousemove",
+    "onmouseout",
+    "onmouseover",
+    "onmouseup",
+    "onmousewheel",
+    "onpause",
+    "onplay",
+    "onplaying",
+    "onprogress",
+    "onratechange",
+    "onreset",
+    "onresize",
+    "onscroll",
+    "onscrollend",
+    "onsecuritypolicyviolation",
+    "onseeked",
+    "onseeking",
+    "onselect",
+    "onslotchange",
+    "onstalled",
+    "onsubmit",
+    "onsuspend",
+    "ontimeupdate",
+    "ontoggle",
+    "onvolumechange",
+    "onwaiting",
+    "onwebkitanimationend",
+    "onwebkitanimationiteration",
+    "onwebkitanimationstart",
+    "onwebkittransitionend",
+    "onwheel",
+    "onauxclick",
+    "ongotpointercapture",
+    "onlostpointercapture",
+    "onpointerdown",
+    "onpointermove",
+    "onpointerup",
+    "onpointercancel",
+    "onpointerover",
+    "onpointerout",
+    "onpointerenter",
+    "onpointerleave",
+    "onselectstart",
+    "onselectionchange",
+    "onanimationcancel",
+    "onanimationend",
+    "onanimationiteration",
+    "onanimationstart",
+    "ontransitionrun",
+    "ontransitionstart",
+    "ontransitionend",
+    "ontransitioncancel",
+    "onbeforexrselect",
+    "onafterprint",
+    "onbeforeprint",
+    "onbeforeunload",
+    "onhashchange",
+    "onlanguagechange",
+    "onmessage",
+    "onmessageerror",
+    "onoffline",
+    "ononline",
+    "onpagehide",
+    "onpageshow",
+    "onpopstate",
+    "onrejectionhandled",
+    "onstorage",
+    "onunhandledrejection",
+    "onunload",
+    "isSecureContext",
+    "crossOriginIsolated",
+    "scheduler",
+    "performance",
+    "trustedTypes",
+    "crypto",
+    "indexedDB",
+    "localStorage",
+    "sessionStorage",
+    "alert",
+    "atob",
+    "blur",
+    "btoa",
+    "cancelAnimationFrame",
+    "cancelIdleCallback",
+    "captureEvents",
+    "clearInterval",
+    "clearTimeout",
+    "close",
+    "confirm",
+    "createImageBitmap",
+    "fetch",
+    "find",
+    "focus",
+    "getComputedStyle",
+    "getSelection",
+    "matchMedia",
+    "moveBy",
+    "moveTo",
+    "open",
+    "postMessage",
+    "print",
+    "prompt",
+    "queueMicrotask",
+    "releaseEvents",
+    "reportError",
+    "requestAnimationFrame",
+    "requestIdleCallback",
+    "requestResize",
+    "resizeBy",
+    "resizeTo",
+    "scroll",
+    "scrollBy",
+    "scrollTo",
+    "setInterval",
+    "setTimeout",
+    "stop",
+    "structuredClone",
+    "webkitCancelAnimationFrame",
+    "webkitRequestAnimationFrame",
+    "chrome",
+    "crashReport",
+    "cookieStore",
+    "ondevicemotion",
+    "ondeviceorientation",
+    "ondeviceorientationabsolute",
+    "onpointerrawupdate",
+    "caches",
+    "documentPictureInPicture",
+    "fetchLater",
+    "getScreenDetails",
+    "queryLocalFonts",
+    "showDirectoryPicker",
+    "showOpenFilePicker",
+    "showSaveFilePicker",
+    "originAgentCluster",
+    "viewport",
+    "onpageswap",
+    "credentialless",
+    "launchQueue",
+    "speechSynthesis",
+    "oninstallresult",
+    "onscrollsnapchange",
+    "onscrollsnapchanging",
+    "ongamepadconnected",
+    "ongamepaddisconnected",
+    "webkitRequestFileSystem",
+    "webkitResolveLocalFileSystemURL",
+    "gtag",
+    "dataLayer",
+    "google_tag_data",
+    "google_tag_manager",
+    "onYouTubeIframeAPIReady",
+    "gaGlobal",
+    "burstConfetti",
+    "heroCookieClick"
+  ]
+}
