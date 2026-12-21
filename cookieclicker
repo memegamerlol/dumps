@@ -1,0 +1,7053 @@
+{
+  "website": {
+    "url": "https://cookie-clickers.io/",
+    "title": "Cookie Clicker"
+  },
+  "elements": [
+    {
+      "tag": "HTML",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "lang",
+          "en-US"
+        ]
+      ]
+    },
+    {
+      "tag": "HEAD",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "consent-mode",
+          "custom"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "charset",
+          "utf-8"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "viewport"
+        ],
+        [
+          "content",
+          "width=device-width, initial-scale=1.0"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "http-equiv",
+          "content-language"
+        ],
+        [
+          "content",
+          "en"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "external"
+        ],
+        [
+          "content",
+          "true"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "distribution"
+        ],
+        [
+          "content",
+          "Global"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "http-equiv",
+          "audience"
+        ],
+        [
+          "content",
+          "General"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "theme-color"
+        ],
+        [
+          "content",
+          "#f3e0b4"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "resource-type"
+        ],
+        [
+          "content",
+          "Game"
+        ]
+      ]
+    },
+    {
+      "tag": "TITLE",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "title"
+        ],
+        [
+          "content",
+          "Cookie Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "description"
+        ],
+        [
+          "content",
+          "Cookie Clicker is an iconic idle game where players click to bake and grow the cookie kingdom with Grandmas, Cursors, and other buildings and upgrades."
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "keywords"
+        ],
+        [
+          "content",
+          "cookie clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "news_keywords"
+        ],
+        [
+          "content",
+          "cookie clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "image_src"
+        ],
+        [
+          "href",
+          "/data/image/options/cookie-banner.jpg"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "canonical"
+        ],
+        [
+          "href",
+          "https://cookie-clickers.io"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "icon"
+        ],
+        [
+          "href",
+          "/cache/data/image/options/cookie_favicon-m60x60.png"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "apple-touch-icon"
+        ],
+        [
+          "href",
+          "/cache/data/image/options/cookie_favicon-m60x60.png"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "apple-touch-icon"
+        ],
+        [
+          "sizes",
+          "57x57"
+        ],
+        [
+          "href",
+          "/cache/data/image/options/cookie_favicon-m57x57.png"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "apple-touch-icon"
+        ],
+        [
+          "sizes",
+          "72x72"
+        ],
+        [
+          "href",
+          "/cache/data/image/options/cookie_favicon-m72x72.png"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "apple-touch-icon"
+        ],
+        [
+          "sizes",
+          "114x114"
+        ],
+        [
+          "href",
+          "/cache/data/image/options/cookie_favicon-m144x144.png"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "property",
+          "og:title"
+        ],
+        [
+          "content",
+          "Cookie Clicker"
+        ],
+        [
+          "itemprop",
+          "headline"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "property",
+          "og:type"
+        ],
+        [
+          "content",
+          "website"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "property",
+          "og:url"
+        ],
+        [
+          "itemprop",
+          "url"
+        ],
+        [
+          "content",
+          "https://cookie-clickers.io"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "property",
+          "og:image"
+        ],
+        [
+          "itemprop",
+          "thumbnailUrl"
+        ],
+        [
+          "content",
+          "/data/image/options/cookie-banner.jpg"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "property",
+          "og:description"
+        ],
+        [
+          "content",
+          "Cookie Clicker is an iconic idle game where players click to bake and grow the cookie kingdom with Grandmas, Cursors, and other buildings and upgrades."
+        ],
+        [
+          "itemprop",
+          "description"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "property",
+          "og:site_name"
+        ],
+        [
+          "content",
+          "Cookie Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "twitter:title"
+        ],
+        [
+          "content",
+          "Cookie Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "twitter:url"
+        ],
+        [
+          "content",
+          "https://cookie-clickers.io"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "twitter:image"
+        ],
+        [
+          "content",
+          "/data/image/options/cookie-banner.jpg"
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "twitter:description"
+        ],
+        [
+          "content",
+          "Cookie Clicker is an iconic idle game where players click to bake and grow the cookie kingdom with Grandmas, Cursors, and other buildings and upgrades."
+        ]
+      ]
+    },
+    {
+      "tag": "META",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "name",
+          "twitter:card"
+        ],
+        [
+          "content",
+          "summary"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "stylesheet"
+        ],
+        [
+          "type",
+          "text/css"
+        ],
+        [
+          "href",
+          "/themes/cookie-clickers.io/rs/css/vendor.min.css"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "stylesheet"
+        ],
+        [
+          "type",
+          "text/css"
+        ],
+        [
+          "href",
+          "/themes/cookie-clickers.io/rs/css/app.css"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "stylesheet"
+        ],
+        [
+          "type",
+          "text/css"
+        ],
+        [
+          "href",
+          "/themes/cookie-clickers.io/rs/css/custom.css"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "preconnect"
+        ],
+        [
+          "href",
+          "https://fonts.googleapis.com"
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "rel",
+          "preconnect"
+        ],
+        [
+          "href",
+          "https://fonts.gstatic.com"
+        ],
+        [
+          "crossorigin",
+          ""
+        ]
+      ]
+    },
+    {
+      "tag": "LINK",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        ],
+        [
+          "rel",
+          "stylesheet"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "https://events.cookie-clickers.io/js/gm-tracker.js"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "async",
+          ""
+        ],
+        [
+          "src",
+          "https://www.googletagmanager.com/gtag/js?id=G-R1CJZG3K3X"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "type",
+          "application/ld+json"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "type",
+          "application/ld+json"
+        ]
+      ]
+    },
+    {
+      "tag": "STYLE",
+      "id": "gmc-css",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "gmc-css"
+        ]
+      ]
+    },
+    {
+      "tag": "BODY",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "wrapper",
+      "attributes": [
+        [
+          "class",
+          "wrapper"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "type",
+          "text/javascript"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "navigation-header mb-4",
+      "attributes": [
+        [
+          "class",
+          "navigation-header mb-4"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "container-fluid",
+      "attributes": [
+        [
+          "class",
+          "container-fluid"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "navigation-header__wrapper",
+      "attributes": [
+        [
+          "class",
+          "navigation-header__wrapper"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "navigation-header__logo",
+      "attributes": [
+        [
+          "class",
+          "navigation-header__logo"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "logo-link",
+      "attributes": [
+        [
+          "href",
+          "/"
+        ],
+        [
+          "class",
+          "logo-link"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/options/cookie-logo-f40x40.webp"
+        ],
+        [
+          "width",
+          "40"
+        ],
+        [
+          "height",
+          "40"
+        ],
+        [
+          "alt",
+          "Cookie Clicker"
+        ],
+        [
+          "title",
+          "Cookie Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "logo-text",
+      "attributes": [
+        [
+          "class",
+          "logo-text"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "navigation-header__search",
+      "attributes": [
+        [
+          "class",
+          "navigation-header__search"
+        ]
+      ]
+    },
+    {
+      "tag": "FORM",
+      "id": "",
+      "classes": "search-container",
+      "attributes": [
+        [
+          "class",
+          "search-container"
+        ],
+        [
+          "action",
+          "/search"
+        ],
+        [
+          "method",
+          "GET"
+        ]
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "search_txt",
+      "classes": "search-input",
+      "attributes": [
+        [
+          "type",
+          "text"
+        ],
+        [
+          "placeholder",
+          "Search Games ..."
+        ],
+        [
+          "name",
+          "q"
+        ],
+        [
+          "id",
+          "search_txt"
+        ],
+        [
+          "class",
+          "search-input"
+        ],
+        [
+          "autocomplete",
+          "off"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "search_button",
+      "classes": "search-button",
+      "attributes": [
+        [
+          "id",
+          "search_button"
+        ],
+        [
+          "class",
+          "search-button"
+        ],
+        [
+          "type",
+          "submit"
+        ],
+        [
+          "aria-label",
+          "Search"
+        ]
+      ]
+    },
+    {
+      "tag": "svg",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "xmlns",
+          "http://www.w3.org/2000/svg"
+        ],
+        [
+          "fill",
+          "none"
+        ],
+        [
+          "viewBox",
+          "0 0 24 24"
+        ],
+        [
+          "stroke",
+          "currentColor"
+        ],
+        [
+          "class",
+          "search-icon"
+        ]
+      ]
+    },
+    {
+      "tag": "path",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "stroke-linecap",
+          "round"
+        ],
+        [
+          "stroke-linejoin",
+          "round"
+        ],
+        [
+          "stroke-width",
+          "2"
+        ],
+        [
+          "d",
+          "m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607z"
+        ]
+      ]
+    },
+    {
+      "tag": "NAV",
+      "id": "",
+      "classes": "navigation-header__menu",
+      "attributes": [
+        [
+          "class",
+          "navigation-header__menu"
+        ]
+      ]
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "navigation-menu",
+      "attributes": [
+        [
+          "class",
+          "navigation-menu"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "navigation-menu__item",
+      "attributes": [
+        [
+          "class",
+          "navigation-menu__item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "navigation-menu__link",
+      "attributes": [
+        [
+          "href",
+          "/category/incremental-games"
+        ],
+        [
+          "class",
+          "navigation-menu__link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "navigation-menu__item",
+      "attributes": [
+        [
+          "class",
+          "navigation-menu__item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "navigation-menu__link",
+      "attributes": [
+        [
+          "href",
+          "/hot-games"
+        ],
+        [
+          "class",
+          "navigation-menu__link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "navigation-menu__item",
+      "attributes": [
+        [
+          "class",
+          "navigation-menu__item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "navigation-menu__link",
+      "attributes": [
+        [
+          "href",
+          "/new-games"
+        ],
+        [
+          "class",
+          "navigation-menu__link"
+        ]
+      ]
+    },
+    {
+      "tag": "STYLE",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "game-wrapper",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "game-wrapper"
+        ],
+        [
+          "style",
+          "position: relative; width: 100%; height: 80vh; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.1);"
+        ],
+        [
+          "class",
+          ""
+        ]
+      ]
+    },
+    {
+      "tag": "IFRAME",
+      "id": "iframehtml5",
+      "classes": "Clsn52HE2ZzhoBMbiAF6",
+      "attributes": [
+        [
+          "id",
+          "iframehtml5"
+        ],
+        [
+          "allowfullscreen",
+          ""
+        ],
+        [
+          "allow",
+          "autoplay; fullscreen; camera; focus-without-user-activation *; monetization; gamepad; keyboard-map *; xr-spatial-tracking; clipboard-write; web-share; accelerometer; magnetometer; gyroscope; microphone *"
+        ],
+        [
+          "name",
+          "gameFrame"
+        ],
+        [
+          "scrolling",
+          "no"
+        ],
+        [
+          "sandbox",
+          "allow-forms allow-modals allow-orientation-lock allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-scripts allow-same-origin allow-downloads"
+        ],
+        [
+          "src",
+          "/cookie-clicker.embed"
+        ],
+        [
+          "title",
+          "Cookie Clicker"
+        ],
+        [
+          "class",
+          "Clsn52HE2ZzhoBMbiAF6"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "style",
+          "margin-top: 15px; display: flex; align-items: center; flex-wrap: nowrap; justify-content: center; margin-bottom: 0.5rem;gap:1rem;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "style",
+          "margin: 0 0.25rem; padding: 0.25rem 0;"
+        ],
+        [
+          "title",
+          "Fullscreen"
+        ]
+      ]
+    },
+    {
+      "tag": "STYLE",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "rating",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "rating"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "inner-rating",
+      "attributes": [
+        [
+          "class",
+          "inner-rating"
+        ],
+        [
+          "itemprop",
+          "reviewRating"
+        ],
+        [
+          "itemscope",
+          ""
+        ],
+        [
+          "itemtype",
+          "http://schema.org/Rating"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "full_rate_1",
+      "classes": "full_rate",
+      "attributes": [
+        [
+          "id",
+          "full_rate_1"
+        ],
+        [
+          "class",
+          "full_rate"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "text-center",
+      "attributes": [
+        [
+          "class",
+          "text-center"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "rating_hover rating-element",
+      "attributes": [
+        [
+          "class",
+          "rating_hover rating-element"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "default-demo",
+      "classes": "rating",
+      "attributes": [
+        [
+          "class",
+          "rating"
+        ],
+        [
+          "id",
+          "default-demo"
+        ],
+        [
+          "data-id",
+          "1"
+        ],
+        [
+          "style",
+          "cursor: pointer; width: 140px;"
+        ],
+        [
+          "data-score",
+          "4.2"
+        ],
+        [
+          "data-readonly",
+          ""
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/themes/cookie-clickers.io/rs/plugins/raty/images/star-on-big.png"
+        ],
+        [
+          "alt",
+          "1"
+        ],
+        [
+          "title",
+          "bad"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/themes/cookie-clickers.io/rs/plugins/raty/images/star-on-big.png"
+        ],
+        [
+          "alt",
+          "2"
+        ],
+        [
+          "title",
+          "poor"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/themes/cookie-clickers.io/rs/plugins/raty/images/star-on-big.png"
+        ],
+        [
+          "alt",
+          "3"
+        ],
+        [
+          "title",
+          "regular"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/themes/cookie-clickers.io/rs/plugins/raty/images/star-on-big.png"
+        ],
+        [
+          "alt",
+          "4"
+        ],
+        [
+          "title",
+          "good"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/themes/cookie-clickers.io/rs/plugins/raty/images/star-off-big.png"
+        ],
+        [
+          "alt",
+          "5"
+        ],
+        [
+          "title",
+          "gorgeous"
+        ]
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "type",
+          "hidden"
+        ],
+        [
+          "name",
+          "score"
+        ],
+        [
+          "value",
+          "4.2"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "rate-avg",
+      "classes": "rating-element",
+      "attributes": [
+        [
+          "class",
+          "rating-element"
+        ],
+        [
+          "id",
+          "rate-avg"
+        ],
+        [
+          "rel",
+          "v:rating"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rate-info",
+      "attributes": [
+        [
+          "class",
+          "rate-info"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "countrate",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "countrate"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "averagerate",
+      "classes": "rating-num gorgeous",
+      "attributes": [
+        [
+          "itemprop",
+          "ratingValue"
+        ],
+        [
+          "class",
+          "rating-num gorgeous"
+        ],
+        [
+          "id",
+          "averagerate"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rating-num gorgeous",
+      "attributes": [
+        [
+          "class",
+          "rating-num gorgeous"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "rating-num gorgeous",
+      "attributes": [
+        [
+          "itemprop",
+          "bestRating"
+        ],
+        [
+          "class",
+          "rating-num gorgeous"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "type",
+          "text/javascript"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "style",
+          "margin: 0 0.25rem; padding: 0.25rem 0;"
+        ],
+        [
+          "title",
+          "Fullscreen"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "expand",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "expand"
+        ],
+        [
+          "title",
+          "Fullscreen"
+        ],
+        [
+          "style",
+          "background: transparent; border: none; border-radius: 50%; padding: 0.5rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem; color: white; transition: 0.2s;"
+        ],
+        [
+          "aria-label",
+          "Fullscreen"
+        ]
+      ]
+    },
+    {
+      "tag": "svg",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "xmlns",
+          "http://www.w3.org/2000/svg"
+        ],
+        [
+          "viewBox",
+          "-32 0 512 512"
+        ],
+        [
+          "width",
+          "1em"
+        ],
+        [
+          "height",
+          "1em"
+        ]
+      ]
+    },
+    {
+      "tag": "path",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "d",
+          "M160 64c0-17.7-14.3-32-32-32s-32 14.3-32 32v64H32c-17.7 0-32 14.3-32 32s14.3 32 32 32h96c17.7 0 32-14.3 32-32V64zM32 320c-17.7 0-32 14.3-32 32s14.3 32 32 32H96v64c0 17.7 14.3 32 32 32s32-14.3 32-32V352c0-17.7-14.3-32-32-32H32zM352 64c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7 14.3 32 32 32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H352V64zM320 320c-17.7 0-32 14.3-32 32v96c0 17.7 14.3 32 32 32s32-14.3 32-32V384h64c17.7 0 32-14.3 32-32s-14.3-32-32-32H320z"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "description",
+      "classes": "description section-indent-sm",
+      "attributes": [
+        [
+          "class",
+          "description section-indent-sm"
+        ],
+        [
+          "id",
+          "description"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "container",
+      "attributes": [
+        [
+          "class",
+          "container"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "description__wrapper",
+      "attributes": [
+        [
+          "class",
+          "description__wrapper"
+        ]
+      ]
+    },
+    {
+      "tag": "PICTURE",
+      "id": "",
+      "classes": "description__img",
+      "attributes": [
+        [
+          "class",
+          "description__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/options/cookie-logo-f160x160.webp"
+        ],
+        [
+          "alt",
+          "Cookie Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "description__body",
+      "attributes": [
+        [
+          "class",
+          "description__body"
+        ]
+      ]
+    },
+    {
+      "tag": "H1",
+      "id": "",
+      "classes": "description__title",
+      "attributes": [
+        [
+          "class",
+          "description__title"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "description__description",
+      "attributes": [
+        [
+          "class",
+          "description__description"
+        ]
+      ]
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "description__list",
+      "attributes": [
+        [
+          "class",
+          "description__list"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "description__list-item",
+      "attributes": [
+        [
+          "class",
+          "description__list-item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "description__link",
+      "attributes": [
+        [
+          "href",
+          "#about"
+        ],
+        [
+          "class",
+          "description__link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "description__list-item",
+      "attributes": [
+        [
+          "class",
+          "description__list-item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "description__link",
+      "attributes": [
+        [
+          "href",
+          "#how-to"
+        ],
+        [
+          "class",
+          "description__link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "description__list-item",
+      "attributes": [
+        [
+          "class",
+          "description__list-item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "description__link",
+      "attributes": [
+        [
+          "href",
+          "#faq"
+        ],
+        [
+          "class",
+          "description__link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "description__list-item",
+      "attributes": [
+        [
+          "class",
+          "description__list-item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "description__link",
+      "attributes": [
+        [
+          "href",
+          "#tips"
+        ],
+        [
+          "class",
+          "description__link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "description__list-item",
+      "attributes": [
+        [
+          "class",
+          "description__list-item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "description__link",
+      "attributes": [
+        [
+          "href",
+          "#discussion"
+        ],
+        [
+          "class",
+          "description__link"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "",
+      "classes": "section-related-game",
+      "attributes": [
+        [
+          "class",
+          "section-related-game"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "container",
+      "attributes": [
+        [
+          "class",
+          "container"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-heading",
+      "attributes": [
+        [
+          "class",
+          "section-heading"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-heading__title",
+      "attributes": [
+        [
+          "class",
+          "section-heading__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "ajax-append",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "ajax-append"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "games",
+      "attributes": [
+        [
+          "class",
+          "games"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/marshmallow-clicker"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/Marshmallow-Clicker-hx120.webp"
+        ],
+        [
+          "alt",
+          "Marshmallow Clicker"
+        ],
+        [
+          "title",
+          "Marshmallow Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Marshmallow Clicker"
+        ],
+        [
+          "title",
+          "Play Marshmallow Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/cookie-clicker-3"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/Cookie-Clicker-3-hx120.webp"
+        ],
+        [
+          "alt",
+          "Cookie Clicker 3"
+        ],
+        [
+          "title",
+          "Cookie Clicker 3"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Cookie Clicker 3"
+        ],
+        [
+          "title",
+          "Play Cookie Clicker 3"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/goo-goo-gaga-clicker"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/Goo-Goo-Gaga-Clicker-hx120.webp"
+        ],
+        [
+          "alt",
+          "Goo Goo Gaga Clicker"
+        ],
+        [
+          "title",
+          "Goo Goo Gaga Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Goo Goo Gaga Clicker"
+        ],
+        [
+          "title",
+          "Play Goo Goo Gaga Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/cookie-clicker-5"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/Cookie-Clicker-5-hx120.webp"
+        ],
+        [
+          "alt",
+          "Cookie Clicker 5"
+        ],
+        [
+          "title",
+          "Cookie Clicker 5"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Cookie Clicker 5"
+        ],
+        [
+          "title",
+          "Play Cookie Clicker 5"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/idle-hypermart-empire"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/Idle-Hypermart-Empire-hx120.webp"
+        ],
+        [
+          "alt",
+          "Idle Hypermart Empire"
+        ],
+        [
+          "title",
+          "Idle Hypermart Empire"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Idle Hypermart Empire"
+        ],
+        [
+          "title",
+          "Play Idle Hypermart Empire"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/tap-rich-idle"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/tap-rich-idle-hx120.webp"
+        ],
+        [
+          "alt",
+          "Tap Rich Idle"
+        ],
+        [
+          "title",
+          "Tap Rich Idle"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Tap Rich Idle"
+        ],
+        [
+          "title",
+          "Play Tap Rich Idle"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/hole-arena"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/HoleArena-hx120.webp"
+        ],
+        [
+          "alt",
+          "Hole Arena"
+        ],
+        [
+          "title",
+          "Hole Arena"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Hole Arena"
+        ],
+        [
+          "title",
+          "Play Hole Arena"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/flip-spot"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/FlipSpot-hx120.webp"
+        ],
+        [
+          "alt",
+          "Flip Spot"
+        ],
+        [
+          "title",
+          "Flip Spot"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Flip Spot"
+        ],
+        [
+          "title",
+          "Play Flip Spot"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/supermarket-simulator"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/Supermarket-Simulator-hx120.webp"
+        ],
+        [
+          "alt",
+          "Supermarket Simulator"
+        ],
+        [
+          "title",
+          "Supermarket Simulator"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Supermarket Simulator"
+        ],
+        [
+          "title",
+          "Play Supermarket Simulator"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/kiwi-clicker"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/kiwi-clicker-hx120.webp"
+        ],
+        [
+          "alt",
+          "Kiwi Clicker"
+        ],
+        [
+          "title",
+          "Kiwi Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Kiwi Clicker"
+        ],
+        [
+          "title",
+          "Play Kiwi Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "pagination",
+      "attributes": [
+        [
+          "class",
+          "pagination"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "overwrite s_paging",
+      "attributes": [
+        [
+          "class",
+          "overwrite s_paging"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "next_page active_",
+      "attributes": [
+        [
+          "class",
+          "next_page active_"
+        ],
+        [
+          "style",
+          ""
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "next_page",
+      "attributes": [
+        [
+          "class",
+          "next_page"
+        ],
+        [
+          "onclick",
+          "paging(2)"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "next_page",
+      "attributes": [
+        [
+          "class",
+          "next_page"
+        ],
+        [
+          "onclick",
+          "paging(3)"
+        ]
+      ]
+    },
+    {
+      "tag": "SPAN",
+      "id": "",
+      "classes": "next_page",
+      "attributes": [
+        [
+          "class",
+          "next_page"
+        ],
+        [
+          "onclick",
+          "paging(10)"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "",
+      "classes": "section-related-game",
+      "attributes": [
+        [
+          "class",
+          "section-related-game"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "container",
+      "attributes": [
+        [
+          "class",
+          "container"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-heading",
+      "attributes": [
+        [
+          "class",
+          "section-heading"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-heading__title",
+      "attributes": [
+        [
+          "class",
+          "section-heading__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "row",
+      "attributes": [
+        [
+          "class",
+          "row"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "games",
+      "attributes": [
+        [
+          "class",
+          "games"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/cookie-crush-christmas-3"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/CookieCrushChristmas3-hx120.webp"
+        ],
+        [
+          "alt",
+          "Cookie Crush Christmas 3"
+        ],
+        [
+          "title",
+          "Cookie Crush Christmas 3"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Cookie Crush Christmas 3"
+        ],
+        [
+          "title",
+          "Play Cookie Crush Christmas 3"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/cookie-detective"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/CookieDetectivegame-hx120.webp"
+        ],
+        [
+          "alt",
+          "Cookie Detective"
+        ],
+        [
+          "title",
+          "Cookie Detective"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Cookie Detective"
+        ],
+        [
+          "title",
+          "Play Cookie Detective"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/mutant-garden-tycoon"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/MutantGardenTycoongame-hx120.webp"
+        ],
+        [
+          "alt",
+          "Mutant Garden Tycoon"
+        ],
+        [
+          "title",
+          "Mutant Garden Tycoon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Mutant Garden Tycoon"
+        ],
+        [
+          "title",
+          "Play Mutant Garden Tycoon"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/rustlight"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/Rustlightgame-hx120.webp"
+        ],
+        [
+          "alt",
+          "Rustlight"
+        ],
+        [
+          "title",
+          "Rustlight"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Rustlight"
+        ],
+        [
+          "title",
+          "Play Rustlight"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/worm-escape"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/WormEscape-hx120.webp"
+        ],
+        [
+          "alt",
+          "Worm Escape"
+        ],
+        [
+          "title",
+          "Worm Escape"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Worm Escape"
+        ],
+        [
+          "title",
+          "Play Worm Escape"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/potato-peeler-tycoon"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/PotatoPeelerTycoon-hx120.webp"
+        ],
+        [
+          "alt",
+          "Potato Peeler Tycoon"
+        ],
+        [
+          "title",
+          "Potato Peeler Tycoon"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Potato Peeler Tycoon"
+        ],
+        [
+          "title",
+          "Play Potato Peeler Tycoon"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/marble-mint"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/MarbleMint-hx120.webp"
+        ],
+        [
+          "alt",
+          "Marble Mint"
+        ],
+        [
+          "title",
+          "Marble Mint"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Marble Mint"
+        ],
+        [
+          "title",
+          "Play Marble Mint"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/stack-tower-pro"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/StackTowerPro-hx120.webp"
+        ],
+        [
+          "alt",
+          "Stack Tower Pro"
+        ],
+        [
+          "title",
+          "Stack Tower Pro"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Stack Tower Pro"
+        ],
+        [
+          "title",
+          "Play Stack Tower Pro"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/every-last-grain"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/EveryLastGrain-hx120.webp"
+        ],
+        [
+          "alt",
+          "Every Last Grain"
+        ],
+        [
+          "title",
+          "Every Last Grain"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play Every Last Grain"
+        ],
+        [
+          "title",
+          "Play Every Last Grain"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "game-item",
+      "attributes": [
+        [
+          "href",
+          "/game/labubu-merge-clicker"
+        ],
+        [
+          "class",
+          "game-item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__img",
+      "attributes": [
+        [
+          "class",
+          "game-item__img"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/game/LABUBUMERGECLICKERgame-hx120.webp"
+        ],
+        [
+          "alt",
+          "LABUBU MERGE CLICKER"
+        ],
+        [
+          "title",
+          "LABUBU MERGE CLICKER"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__infor",
+      "attributes": [
+        [
+          "class",
+          "game-item__infor"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__title",
+      "attributes": [
+        [
+          "class",
+          "game-item__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "game-item__bottom",
+      "attributes": [
+        [
+          "class",
+          "game-item__bottom"
+        ]
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "classes": "play-btn",
+      "attributes": [
+        [
+          "class",
+          "play-btn"
+        ],
+        [
+          "aria-label",
+          "Play LABUBU MERGE CLICKER"
+        ],
+        [
+          "title",
+          "Play LABUBU MERGE CLICKER"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "about",
+      "classes": "about section-indent",
+      "attributes": [
+        [
+          "class",
+          "about section-indent"
+        ],
+        [
+          "id",
+          "about"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "container",
+      "attributes": [
+        [
+          "class",
+          "container"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-heading",
+      "attributes": [
+        [
+          "class",
+          "section-heading"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-heading__title",
+      "attributes": [
+        [
+          "class",
+          "section-heading__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "about__wrapper",
+      "attributes": [
+        [
+          "class",
+          "about__wrapper"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "about__content",
+      "attributes": [
+        [
+          "class",
+          "about__content"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "https://cookie-clickers.io/"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "https://cookie-clickers.io/game/cookie-clicker-3"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "https://cookie-clickers.io/game/cookie-clicker-5"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "https://cookie-clickers.io/category/incremental-games"
+        ]
+      ]
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "https://cookie-clickers.io/game/supermarket-simulator"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "https://cookie-clickers.io/game/kiwi-clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "https://cookie-clickers.io/game/marshmallow-clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "cate-group",
+      "attributes": [
+        [
+          "class",
+          "cate-group"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "navigation-menu__link",
+      "attributes": [
+        [
+          "class",
+          "navigation-menu__link"
+        ],
+        [
+          "href",
+          "/category/clicker-games"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "navigation-menu__link",
+      "attributes": [
+        [
+          "class",
+          "navigation-menu__link"
+        ],
+        [
+          "href",
+          "/category/idle-games"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "navigation-menu__link",
+      "attributes": [
+        [
+          "class",
+          "navigation-menu__link"
+        ],
+        [
+          "href",
+          "/category/casual-games"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "navigation-menu__link",
+      "attributes": [
+        [
+          "class",
+          "navigation-menu__link"
+        ],
+        [
+          "href",
+          "/category/incremental-games"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "how-to",
+      "classes": "how-to section-indent",
+      "attributes": [
+        [
+          "class",
+          "how-to section-indent"
+        ],
+        [
+          "id",
+          "how-to"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "container",
+      "attributes": [
+        [
+          "class",
+          "container"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-heading",
+      "attributes": [
+        [
+          "class",
+          "section-heading"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "section-heading__title",
+      "attributes": [
+        [
+          "class",
+          "section-heading__title"
+        ]
+      ]
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "how-to__wrapper",
+      "attributes": [
+        [
+          "class",
+          "how-to__wrapper"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "how-to__item",
+      "attributes": [
+        [
+          "class",
+          "how-to__item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "how-to__elem",
+      "attributes": [
+        [
+          "class",
+          "how-to__elem"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "how-to__title",
+      "attributes": [
+        [
+          "class",
+          "how-to__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "how-to__content",
+      "attributes": [
+        [
+          "class",
+          "how-to__content"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "how-to__description",
+      "attributes": [
+        [
+          "class",
+          "how-to__description"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "at",
+          ""
+        ],
+        [
+          "the",
+          ""
+        ],
+        [
+          "start",
+          ""
+        ],
+        [
+          "every",
+          ""
+        ],
+        [
+          "cookie",
+          ""
+        ],
+        [
+          "matters",
+          ""
+        ],
+        [
+          "early",
+          ""
+        ],
+        [
+          "purchases",
+          ""
+        ],
+        [
+          "can",
+          ""
+        ],
+        [
+          "dramatically",
+          ""
+        ],
+        [
+          "affect",
+          ""
+        ],
+        [
+          "how",
+          ""
+        ],
+        [
+          "quickly",
+          ""
+        ],
+        [
+          "your",
+          ""
+        ],
+        [
+          "bakery",
+          ""
+        ],
+        [
+          "grows",
+          ""
+        ],
+        [
+          "p",
+          ""
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "https://cookie-clickers.io/data/image/firstcookies.png"
+        ],
+        [
+          "alt",
+          "Click to earn some first cookies="
+        ],
+        [
+          "loading",
+          "lazy"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "how-to__item",
+      "attributes": [
+        [
+          "class",
+          "how-to__item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "how-to__elem",
+      "attributes": [
+        [
+          "class",
+          "how-to__elem"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "how-to__title",
+      "attributes": [
+        [
+          "class",
+          "how-to__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "how-to__content",
+      "attributes": [
+        [
+          "class",
+          "how-to__content"
+        ]
+      ]
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "how-to__description",
+      "attributes": [
+        [
+          "class",
+          "how-to__description"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "https://cookie-clickers.io/data/image/buybuildings.png"
+        ],
+        [
+          "alt",
+          "Buy Buildings"
+        ],
+        [
+          "title",
+          "Buy Buildings"
+        ],
+        [
+          "loading",
+          "lazy"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "how-to__item",
+      "attributes": [
+        [
+          "class",
+          "how-to__item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "how-to__elem",
+      "attributes": [
+        [
+          "class",
+          "how-to__elem"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "how-to__title",
+      "attributes": [
+        [
+          "class",
+          "how-to__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "how-to__content",
+      "attributes": [
+        [
+          "class",
+          "how-to__content"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "how-to__description",
+      "attributes": [
+        [
+          "class",
+          "how-to__description"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "https://cookie-clickers.io/data/image/upgrades.png"
+        ],
+        [
+          "alt",
+          "Purchase upgrades="
+        ],
+        [
+          "title",
+          "Purchase upgrades"
+        ],
+        [
+          "loading",
+          "lazy"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "how-to__item",
+      "attributes": [
+        [
+          "class",
+          "how-to__item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "how-to__elem",
+      "attributes": [
+        [
+          "class",
+          "how-to__elem"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "how-to__title",
+      "attributes": [
+        [
+          "class",
+          "how-to__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "how-to__content",
+      "attributes": [
+        [
+          "class",
+          "how-to__content"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "how-to__description",
+      "attributes": [
+        [
+          "class",
+          "how-to__description"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "https://cookie-clickers.io/data/image/increasecps.png"
+        ],
+        [
+          "alt",
+          "Increase Your CpS="
+        ],
+        [
+          "title",
+          "Increase Your CpS"
+        ],
+        [
+          "loading",
+          "lazy"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "how-to__item",
+      "attributes": [
+        [
+          "class",
+          "how-to__item"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "how-to__elem",
+      "attributes": [
+        [
+          "class",
+          "how-to__elem"
+        ]
+      ]
+    },
+    {
+      "tag": "H3",
+      "id": "",
+      "classes": "how-to__title",
+      "attributes": [
+        [
+          "class",
+          "how-to__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "how-to__content",
+      "attributes": [
+        [
+          "class",
+          "how-to__content"
+        ]
+      ]
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "how-to__description",
+      "attributes": [
+        [
+          "class",
+          "how-to__description"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "https://cookie-clickers.io/data/image/goldencookies.png"
+        ],
+        [
+          "alt",
+          "Golden Cookies"
+        ],
+        [
+          "title",
+          "Golden Cookies"
+        ],
+        [
+          "loading",
+          "lazy"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "tips",
+      "classes": "advantages section-indent",
+      "attributes": [
+        [
+          "class",
+          "advantages section-indent"
+        ],
+        [
+          "id",
+          "tips"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "container",
+      "attributes": [
+        [
+          "class",
+          "container"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-inner__content content",
+      "attributes": [
+        [
+          "class",
+          "section-inner__content content"
+        ]
+      ]
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SECTION",
+      "id": "tips",
+      "classes": "tips",
+      "attributes": [
+        [
+          "class",
+          "tips"
+        ],
+        [
+          "id",
+          "tips"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "container",
+      "attributes": [
+        [
+          "class",
+          "container"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-heading",
+      "attributes": [
+        [
+          "class",
+          "section-heading"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "section-heading__title",
+      "attributes": [
+        [
+          "class",
+          "section-heading__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-inner__content content",
+      "attributes": [
+        [
+          "class",
+          "section-inner__content content"
+        ]
+      ]
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SECTION",
+      "id": "faq",
+      "classes": "faq section-indent",
+      "attributes": [
+        [
+          "class",
+          "faq section-indent"
+        ],
+        [
+          "id",
+          "faq"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "container",
+      "attributes": [
+        [
+          "class",
+          "container"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "section-heading",
+      "attributes": [
+        [
+          "class",
+          "section-heading"
+        ]
+      ]
+    },
+    {
+      "tag": "H2",
+      "id": "",
+      "classes": "section-heading__title",
+      "attributes": [
+        [
+          "class",
+          "section-heading__title"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "faq__wrapper",
+      "attributes": [
+        [
+          "class",
+          "faq__wrapper"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon faq__item",
+      "attributes": [
+        [
+          "class",
+          "accordeon faq__item"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "accordeon__trigger",
+      "attributes": [
+        [
+          "class",
+          "accordeon__trigger"
+        ],
+        [
+          "style",
+          "pointer-events: auto;"
+        ]
+      ]
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__wrapper",
+      "attributes": [
+        [
+          "class",
+          "accordeon__wrapper"
+        ],
+        [
+          "style",
+          "display: none;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__content",
+      "attributes": [
+        [
+          "class",
+          "accordeon__content"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon faq__item",
+      "attributes": [
+        [
+          "class",
+          "accordeon faq__item"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "accordeon__trigger",
+      "attributes": [
+        [
+          "class",
+          "accordeon__trigger"
+        ],
+        [
+          "style",
+          "pointer-events: auto;"
+        ]
+      ]
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__wrapper",
+      "attributes": [
+        [
+          "class",
+          "accordeon__wrapper"
+        ],
+        [
+          "style",
+          "display: none;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__content",
+      "attributes": [
+        [
+          "class",
+          "accordeon__content"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon faq__item",
+      "attributes": [
+        [
+          "class",
+          "accordeon faq__item"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "accordeon__trigger",
+      "attributes": [
+        [
+          "class",
+          "accordeon__trigger"
+        ],
+        [
+          "style",
+          "pointer-events: auto;"
+        ]
+      ]
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__wrapper",
+      "attributes": [
+        [
+          "class",
+          "accordeon__wrapper"
+        ],
+        [
+          "style",
+          "display: none;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__content",
+      "attributes": [
+        [
+          "class",
+          "accordeon__content"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon faq__item",
+      "attributes": [
+        [
+          "class",
+          "accordeon faq__item"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "accordeon__trigger",
+      "attributes": [
+        [
+          "class",
+          "accordeon__trigger"
+        ],
+        [
+          "style",
+          "pointer-events: auto;"
+        ]
+      ]
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__wrapper",
+      "attributes": [
+        [
+          "class",
+          "accordeon__wrapper"
+        ],
+        [
+          "style",
+          "display: none;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__content",
+      "attributes": [
+        [
+          "class",
+          "accordeon__content"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon faq__item",
+      "attributes": [
+        [
+          "class",
+          "accordeon faq__item"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "accordeon__trigger",
+      "attributes": [
+        [
+          "class",
+          "accordeon__trigger"
+        ],
+        [
+          "style",
+          "pointer-events: auto;"
+        ]
+      ]
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__wrapper",
+      "attributes": [
+        [
+          "class",
+          "accordeon__wrapper"
+        ],
+        [
+          "style",
+          "display: none;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__content",
+      "attributes": [
+        [
+          "class",
+          "accordeon__content"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon faq__item",
+      "attributes": [
+        [
+          "class",
+          "accordeon faq__item"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "accordeon__trigger",
+      "attributes": [
+        [
+          "class",
+          "accordeon__trigger"
+        ],
+        [
+          "style",
+          "pointer-events: auto;"
+        ]
+      ]
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__wrapper",
+      "attributes": [
+        [
+          "class",
+          "accordeon__wrapper"
+        ],
+        [
+          "style",
+          "display: none;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "accordeon__content",
+      "attributes": [
+        [
+          "class",
+          "accordeon__content"
+        ]
+      ]
+    },
+    {
+      "tag": "SECTION",
+      "id": "discussion",
+      "classes": "rating section-indent",
+      "attributes": [
+        [
+          "class",
+          "rating section-indent"
+        ],
+        [
+          "id",
+          "discussion"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "container",
+      "attributes": [
+        [
+          "class",
+          "container"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "comments-form-wrapper",
+      "attributes": [
+        [
+          "class",
+          "comments-form-wrapper"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "style",
+          "font-size:1.2em;margin-bottom:0.5rem;font-weight:bold;"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "comment-company",
+      "attributes": [
+        [
+          "class",
+          "comment-company"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "comments_area",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "comments_area"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "comment_loading",
+      "attributes": [
+        [
+          "class",
+          "comment_loading"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "list_comment",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "list_comment"
+        ]
+      ]
+    },
+    {
+      "tag": "STYLE",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "comment-load-more",
+      "attributes": [
+        [
+          "class",
+          "comment-load-more"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "make-comment",
+      "attributes": [
+        [
+          "class",
+          "make-comment"
+        ]
+      ]
+    },
+    {
+      "tag": "FORM",
+      "id": "comment_form",
+      "classes": "form-group",
+      "attributes": [
+        [
+          "id",
+          "comment_form"
+        ],
+        [
+          "class",
+          "form-group"
+        ],
+        [
+          "novalidate",
+          "novalidate"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "row",
+      "attributes": [
+        [
+          "class",
+          "row"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "comment_errors",
+      "classes": "col-md-12",
+      "attributes": [
+        [
+          "class",
+          "col-md-12"
+        ],
+        [
+          "id",
+          "comment_errors"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "col-md-12",
+      "attributes": [
+        [
+          "class",
+          "col-md-12"
+        ]
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "comment_author",
+      "classes": "form-control",
+      "attributes": [
+        [
+          "id",
+          "comment_author"
+        ],
+        [
+          "name",
+          "comment_author"
+        ],
+        [
+          "class",
+          "form-control"
+        ],
+        [
+          "type",
+          "text"
+        ],
+        [
+          "value",
+          ""
+        ],
+        [
+          "size",
+          "30"
+        ],
+        [
+          "maxlength",
+          "50"
+        ],
+        [
+          "placeholder",
+          "Name"
+        ],
+        [
+          "autocomplete",
+          "off"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "col-md-12",
+      "attributes": [
+        [
+          "class",
+          "col-md-12"
+        ]
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "comment_email",
+      "classes": "form-control",
+      "attributes": [
+        [
+          "id",
+          "comment_email"
+        ],
+        [
+          "name",
+          "comment_email"
+        ],
+        [
+          "type",
+          "input"
+        ],
+        [
+          "value",
+          ""
+        ],
+        [
+          "size",
+          "30"
+        ],
+        [
+          "class",
+          "form-control"
+        ],
+        [
+          "maxlength",
+          "100"
+        ],
+        [
+          "placeholder",
+          "Email"
+        ],
+        [
+          "autocomplete",
+          "off"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "col-md-12",
+      "attributes": [
+        [
+          "class",
+          "col-md-12"
+        ]
+      ]
+    },
+    {
+      "tag": "TEXTAREA",
+      "id": "comment_content",
+      "classes": "form-control",
+      "attributes": [
+        [
+          "id",
+          "comment_content"
+        ],
+        [
+          "name",
+          "comment_content"
+        ],
+        [
+          "class",
+          "form-control"
+        ],
+        [
+          "cols",
+          "45"
+        ],
+        [
+          "rows",
+          "3"
+        ],
+        [
+          "maxlength",
+          "65525"
+        ],
+        [
+          "placeholder",
+          "Content"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "col-md-12",
+      "attributes": [
+        [
+          "class",
+          "col-md-12"
+        ],
+        [
+          "style",
+          "padding-top:10px;padding-bottom:10px"
+        ]
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "commentChecked",
+      "classes": "",
+      "attributes": [
+        [
+          "id",
+          "commentChecked"
+        ],
+        [
+          "type",
+          "checkbox"
+        ],
+        [
+          "name",
+          "commentChecked"
+        ]
+      ]
+    },
+    {
+      "tag": "LABEL",
+      "id": "",
+      "classes": "commentChecked-text",
+      "attributes": [
+        [
+          "for",
+          "commentChecked"
+        ],
+        [
+          "style",
+          "display:unset!important;cursor:pointer;"
+        ],
+        [
+          "class",
+          "commentChecked-text"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "col-md-12 pull-center",
+      "attributes": [
+        [
+          "class",
+          "col-md-12 pull-center"
+        ],
+        [
+          "style",
+          "padding-bottom: 10px;"
+        ]
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "",
+      "classes": "submit btn btn-primary",
+      "attributes": [
+        [
+          "name",
+          "submit"
+        ],
+        [
+          "type",
+          "submit"
+        ],
+        [
+          "class",
+          "submit btn btn-primary"
+        ],
+        [
+          "value",
+          "Comment"
+        ]
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "parent_id",
+      "classes": "",
+      "attributes": [
+        [
+          "type",
+          "hidden"
+        ],
+        [
+          "name",
+          "parent_id"
+        ],
+        [
+          "id",
+          "parent_id"
+        ],
+        [
+          "value",
+          "0"
+        ]
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "btn_cancel",
+      "classes": "submit btn btn-primary pull-right hidden",
+      "attributes": [
+        [
+          "type",
+          "button"
+        ],
+        [
+          "onclick",
+          "reply_all(); return false;"
+        ],
+        [
+          "id",
+          "btn_cancel"
+        ],
+        [
+          "class",
+          "submit btn btn-primary pull-right hidden"
+        ],
+        [
+          "value",
+          "Cancel"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "STYLE",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "type",
+          "application/ld+json"
+        ]
+      ]
+    },
+    {
+      "tag": "FOOTER",
+      "id": "footer",
+      "classes": "footer",
+      "attributes": [
+        [
+          "class",
+          "footer"
+        ],
+        [
+          "id",
+          "footer"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "container",
+      "attributes": [
+        [
+          "class",
+          "container"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "footer__wrapper",
+      "attributes": [
+        [
+          "class",
+          "footer__wrapper"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "footer__inner",
+      "attributes": [
+        [
+          "class",
+          "footer__inner"
+        ]
+      ]
+    },
+    {
+      "tag": "PICTURE",
+      "id": "",
+      "classes": "footer__logotype",
+      "attributes": [
+        [
+          "class",
+          "footer__logotype"
+        ]
+      ]
+    },
+    {
+      "tag": "IMG",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/cache/data/image/options/cookie-logo-h32x32.webp"
+        ],
+        [
+          "alt",
+          "Cookie Clicker"
+        ],
+        [
+          "title",
+          "Cookie Clicker"
+        ]
+      ]
+    },
+    {
+      "tag": "P",
+      "id": "",
+      "classes": "footer__copyright",
+      "attributes": [
+        [
+          "class",
+          "footer__copyright"
+        ]
+      ]
+    },
+    {
+      "tag": "UL",
+      "id": "",
+      "classes": "footer__list",
+      "attributes": [
+        [
+          "class",
+          "footer__list"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "footer__item",
+      "attributes": [
+        [
+          "class",
+          "footer__item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "footer__link",
+      "attributes": [
+        [
+          "href",
+          "/about-us"
+        ],
+        [
+          "class",
+          "footer__link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "footer__item",
+      "attributes": [
+        [
+          "class",
+          "footer__item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "footer__link",
+      "attributes": [
+        [
+          "href",
+          "/copyright-infringement-notice-procedure"
+        ],
+        [
+          "class",
+          "footer__link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "footer__item",
+      "attributes": [
+        [
+          "class",
+          "footer__item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "footer__link",
+      "attributes": [
+        [
+          "href",
+          "/term-of-use"
+        ],
+        [
+          "class",
+          "footer__link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "footer__item",
+      "attributes": [
+        [
+          "class",
+          "footer__item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "footer__link",
+      "attributes": [
+        [
+          "href",
+          "/privacy-policy"
+        ],
+        [
+          "class",
+          "footer__link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "footer__item",
+      "attributes": [
+        [
+          "class",
+          "footer__item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "footer__link",
+      "attributes": [
+        [
+          "href",
+          "/contact-us"
+        ],
+        [
+          "class",
+          "footer__link"
+        ]
+      ]
+    },
+    {
+      "tag": "LI",
+      "id": "",
+      "classes": "footer__item",
+      "attributes": [
+        [
+          "class",
+          "footer__item"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "footer__link",
+      "attributes": [
+        [
+          "href",
+          "#privacy-choices"
+        ],
+        [
+          "class",
+          "footer__link"
+        ]
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "classes": "footer__claim",
+      "attributes": [
+        [
+          "class",
+          "footer__claim"
+        ],
+        [
+          "style",
+          "text-align:center"
+        ]
+      ]
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "href",
+          "/"
+        ]
+      ]
+    },
+    {
+      "tag": "STRONG",
+      "id": "",
+      "classes": "",
+      "attributes": []
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/themes/cookie-clickers.io/rs/js/jquery-3.7.1.min.js"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/themes/cookie-clickers.io/rs/js/jquery.validate.min.js"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/themes/cookie-clickers.io/rs/js/vendor.min.js"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/themes/cookie-clickers.io/rs/js/footer.js"
+        ]
+      ]
+    },
+    {
+      "tag": "SCRIPT",
+      "id": "",
+      "classes": "",
+      "attributes": [
+        [
+          "src",
+          "/themes/cookie-clickers.io/rs/plugins/raty/jquery.raty.js"
+        ]
+      ]
+    }
+  ],
+  "buttons": [
+    {
+      "id": "search_button",
+      "text": "",
+      "html": "<button id=\"search_button\" class=\"search-button\" type=\"submit\" aria-label=\"Search\"><svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" class=\"search-icon\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607z\"></path></svg></button>"
+    },
+    {
+      "id": "expand",
+      "text": "",
+      "html": "<button id=\"expand\" title=\"Fullscreen\" style=\"background: transparent; border: none; border-radius: 50%; padding: 0.5rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem; color: white; transition: 0.2s;\" aria-label=\"Fullscreen\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-32 0 512 512\" width=\"1em\" height=\"1em\"><path d=\"M160 64c0-17.7-14.3-32-32-32s-32 14.3-32 32v64H32c-17.7 0-32 14.3-32 32s14.3 32 32 32h96c17.7 0 32-14.3 32-32V64zM32 320c-17.7 0-32 14.3-32 32s14.3 32 32 32H96v64c0 17.7 14.3 32 32 32s32-14.3 32-32V352c0-17.7-14.3-32-32-32H32zM352 64c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7 14.3 32 32 32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H352V64zM320 320c-17.7 0-32 14.3-32 32v96c0 17.7 14.3 32 32 32s32-14.3 32-32V384h64c17.7 0 32-14.3 32-32s-14.3-32-32-32H320z\"></path></svg></button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Marshmallow Clicker\" title=\"Play Marshmallow Clicker\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Cookie Clicker 3\" title=\"Play Cookie Clicker 3\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Goo Goo Gaga Clicker\" title=\"Play Goo Goo Gaga Clicker\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Cookie Clicker 5\" title=\"Play Cookie Clicker 5\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Idle Hypermart Empire\" title=\"Play Idle Hypermart Empire\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Tap Rich Idle\" title=\"Play Tap Rich Idle\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Hole Arena\" title=\"Play Hole Arena\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Flip Spot\" title=\"Play Flip Spot\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Supermarket Simulator\" title=\"Play Supermarket Simulator\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Kiwi Clicker\" title=\"Play Kiwi Clicker\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Cookie Crush Christmas 3\" title=\"Play Cookie Crush Christmas 3\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Cookie Detective\" title=\"Play Cookie Detective\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Mutant Garden Tycoon\" title=\"Play Mutant Garden Tycoon\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Rustlight\" title=\"Play Rustlight\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Worm Escape\" title=\"Play Worm Escape\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Potato Peeler Tycoon\" title=\"Play Potato Peeler Tycoon\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Marble Mint\" title=\"Play Marble Mint\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Stack Tower Pro\" title=\"Play Stack Tower Pro\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play Every Last Grain\" title=\"Play Every Last Grain\">Play</button>"
+    },
+    {
+      "id": "",
+      "text": "Play",
+      "html": "<button class=\"play-btn\" aria-label=\"Play LABUBU MERGE CLICKER\" title=\"Play LABUBU MERGE CLICKER\">Play</button>"
+    }
+  ],
+  "forms": [
+    {
+      "id": "",
+      "action": "https://cookie-clickers.io/search",
+      "method": "get"
+    },
+    {
+      "id": "comment_form",
+      "action": "https://cookie-clickers.io/",
+      "method": "get"
+    }
+  ],
+  "links": [
+    "https://cookie-clickers.io/",
+    "https://cookie-clickers.io/category/incremental-games",
+    "https://cookie-clickers.io/hot-games",
+    "https://cookie-clickers.io/new-games",
+    "https://cookie-clickers.io/#about",
+    "https://cookie-clickers.io/#how-to",
+    "https://cookie-clickers.io/#faq",
+    "https://cookie-clickers.io/#tips",
+    "https://cookie-clickers.io/#discussion",
+    "https://cookie-clickers.io/game/marshmallow-clicker",
+    "https://cookie-clickers.io/game/cookie-clicker-3",
+    "https://cookie-clickers.io/game/goo-goo-gaga-clicker",
+    "https://cookie-clickers.io/game/cookie-clicker-5",
+    "https://cookie-clickers.io/game/idle-hypermart-empire",
+    "https://cookie-clickers.io/game/tap-rich-idle",
+    "https://cookie-clickers.io/game/hole-arena",
+    "https://cookie-clickers.io/game/flip-spot",
+    "https://cookie-clickers.io/game/supermarket-simulator",
+    "https://cookie-clickers.io/game/kiwi-clicker",
+    "https://cookie-clickers.io/game/cookie-crush-christmas-3",
+    "https://cookie-clickers.io/game/cookie-detective",
+    "https://cookie-clickers.io/game/mutant-garden-tycoon",
+    "https://cookie-clickers.io/game/rustlight",
+    "https://cookie-clickers.io/game/worm-escape",
+    "https://cookie-clickers.io/game/potato-peeler-tycoon",
+    "https://cookie-clickers.io/game/marble-mint",
+    "https://cookie-clickers.io/game/stack-tower-pro",
+    "https://cookie-clickers.io/game/every-last-grain",
+    "https://cookie-clickers.io/game/labubu-merge-clicker",
+    "https://cookie-clickers.io/",
+    "https://cookie-clickers.io/game/cookie-clicker-3",
+    "https://cookie-clickers.io/game/cookie-clicker-5",
+    "https://cookie-clickers.io/category/incremental-games",
+    "https://cookie-clickers.io/game/supermarket-simulator",
+    "https://cookie-clickers.io/game/kiwi-clicker",
+    "https://cookie-clickers.io/game/marshmallow-clicker",
+    "https://cookie-clickers.io/category/clicker-games",
+    "https://cookie-clickers.io/category/idle-games",
+    "https://cookie-clickers.io/category/casual-games",
+    "https://cookie-clickers.io/category/incremental-games",
+    "https://cookie-clickers.io/about-us",
+    "https://cookie-clickers.io/copyright-infringement-notice-procedure",
+    "https://cookie-clickers.io/term-of-use",
+    "https://cookie-clickers.io/privacy-policy",
+    "https://cookie-clickers.io/contact-us",
+    "https://cookie-clickers.io/#privacy-choices",
+    "https://cookie-clickers.io/"
+  ],
+  "scripts": [
+    "https://events.cookie-clickers.io/js/gm-tracker.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-R1CJZG3K3X",
+    "window.dataLayer = window.dataLayer || [];\n\n\t\tfunction gtag() {\n\t\t\tdataLayer.push(arguments);\n\t\t}\n\t\tgtag('js', new Date());\n\n\t\tgtag('config', 'G-R1CJZG3K3X');",
+    "let id_game = '';\n let url_game = '';\n let slug_home = \"cookie-clicker\";\n let keywords = '';\n let tag_id = '';\n let category_id = '';\n let field_order = '';\n let order_type = '';\n let is_hot = '';\n let is_new = '';\n let limit = '';",
+    "{\n\t\t\t\"@context\": \"https://schema.org\",\n\t\t\t\"@type\": \"WebSite\",\n\t\t\t\"name\": \"Cookie Clicker\",\n\t\t\t\"alternateName\": [\"Cookie Clicker Game\"],\n\t\t\t\"url\": \"https://cookie-clickers.io\"\n\t\t}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"Cookie Clicker\",\"image\":\"https://cookie-clickers.io/data/image/options/cookie-logo.png\",\"@id\":\"https://cookie-clickers.io/\",\"url\":\"https://cookie-clickers.io\",\"telephone\":\"(212) 475-8130\",\"priceRange\":\"$\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"82 W 3rd St #1, New York, NY 10012\",\"addressLocality\":\" New York\",\"addressRegion\":\"NY\",\"postalCode\":\"10012\",\"addressCountry\":\"US\"},\"OpeningHoursSpecification\":{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\"opens\":\"00:00\",\"closes\":\"23:59\"},\"sameAs\":[\"\"]} ",
+    "var themeurl = \"http:\\/\\/cookie-clickers.io\\/themes\\/cookie-clickers.io\\/\";\n function get_format_url(controller, action) {\n var urlformat = null;\n urlformat = urlformat.replace(':c:', controller);\n return urlformat.replace(':a:', action);\n }",
+    "var dir_theme = '/themes/cookie-clickers.io/';",
+    "window.addEventListener('DOMContentLoaded', function() {\n function loadScript(src, callback) {\n let script = document.createElement(\"script\");\n script.src = src;\n script.onload = callback;\n document.body.appendChild(script);\n }\n let raty_script_url = \"/themes/cookie-clickers.io/rs/plugins/raty/jquery.raty.js\";\n loadScript(raty_script_url, () => {\n rateForFun();\n ratingJs();\n })\n\n });\n\n function rateForFun() {\n var readonly = $(this).data('readonly');\n $('.default-rating').raty({\n readOnly: function() {\n return $(this).data('readonly');\n },\n score: function() {\n return $(this).attr('data-score');\n },\n });\n }\n\n function ratingJs() {\n var readdddonly;\n var style = '-big';\n readdddonly = $('#default-demo').attr('data-readonly');\n $('#default-demo').raty({\n readOnly: readdddonly,\n cancelOff: dir_theme + 'rs/plugins/raty/images/cancel-off.png',\n cancelOn: dir_theme + 'rs/plugins/raty/images/cancel-on.png',\n starHalf: dir_theme + 'rs/plugins/raty/images/star-half' + style + '.png',\n starOff: ",
+    "window.addEventListener('DOMContentLoaded', () => {\n jQuery(\"#go_to_comment\").click(function() {\n jQuery(\"html, body\").animate({\n scrollTop: jQuery(\"#comment_form\").offset().top\n }, 1000);\n });\n jQuery(\"#comment_form\").validate({\n focusInvalid: false,\n onfocusout: false,\n errorElement: \"div\",\n errorPlacement: function(error, element) {\n error.appendTo(\"div#comment_errors\");\n },\n ignore: \".ignore\",\n rules: {\n \"comment_content\": {\n required: true,\n maxlength: 65525\n },\n \"comment_author\": {\n required: true,\n maxlength: 50\n },\n \"comment_email\": {\n required: true,\n email: true,\n maxlength: 100\n },\n \"commentChecked\": {\n required: true\n }\n },\n messages: {\n \"comment_content\": {\n required: \"Please type your comment!\",\n maxlength: \"\"\n },\n \"comment_author\": {\n required: \"Please type your name!\",\n maxlength: \"\"\n },\n \"comment_email\": {\n required: \"Please type your email\",\n email: \"Check your email is not exactly!\",\n maxlength: \"\"\n },\n \"commentChecked\": {\n required: \"Please agree to the terms and co",
+    "function reply_to(comment_id) {\n jQuery(\"#comment_form\").addClass(\"commentBlock\");\n jQuery(\"#btn_cancel\").removeClass(\"hidden\");\n jQuery(\"#comment_form\").trigger(\"reset\");\n jQuery(\"#parent_id\").val(comment_id);\n jQuery(\"#comment_form\").appendTo(\"#comment_\" + comment_id);\n }\n\n function reply_all() {\n jQuery(\"#comment_form\").trigger(\"reset\");\n jQuery(\"#parent_id\").val(\"0\");\n jQuery(\"#comment_form\").appendTo(\".make-comment\");\n jQuery(\"#btn_cancel\").addClass(\"hidden\");\n jQuery(\"#comment_form\").removeClass(\"commentBlock\");\n }\n\n function comment_vote(comment_id, vote) {\n jQuery(\".comment_vote_row_\" + comment_id).css(\"fontSize\", 0);\n jQuery(\".comment_vote_row_\" + comment_id).prop('onclick', null).off('click');\n\n var comment_comment_voteajax = \"/comment-vote.ajax\";\n var metadataload = {};\n metadataload.comment_id = comment_id;\n metadataload.vote = vote;\n jQuery.ajax({\n url: comment_comment_voteajax,\n data: metadataload,\n type: 'POST',\n success: function(data) {\n if (data != '') {\n var result =",
+    "order_type = \"DESC\";\n field_order = \"views\";\n tag_id = \"\";\n category_id = \"\";\n keywords = \"\";\n is_hot = \"\";\n is_new = \"\";\n limit = \"10\";",
+    "[\n {\n \"@context\": \"https://schema.org\",\n \"@type\": \"SoftwareApplication\",\n \"name\": \"Cookie Clicker\",\n \"url\": \"https://cookie-clickers.io\",\n \"description\": \"Cookie Clicker is an iconic idle game where players click to bake and grow the cookie kingdom with Grandmas, Cursors, and other buildings and upgrades.\",\n \"author\": {\n \"@type\": \"Organization\",\n \"name\": \"Cookie Clicker\"\n },\n \"applicationCategory\": \"GameApplication\",\n \"operatingSystem\": \"any\",\n \"aggregateRating\": {\n \"@type\": \"AggregateRating\",\n \"worstRating\": 1,\n \"bestRating\": 5,\n \"ratingValue\": \"4.2\",\n \"ratingCount\": \"135\"\n },\n \"image\": \"https://cookie-clickers.io/data/image/options/cookie-logo.png\",\n \"offers\": {\n \"@type\": \"Offer\",\n \"category\": \"free\",\n \"price\": 0,\n \"priceCurrency\": \"USD\"\n }\n },\n {\n \"@context\": \"https://schema.org\",\n \"@type\": \"BreadcrumbList\",\n \"itemListElement\": [\n {\n \"@type\": \"ListItem\",\n \"position\": 1,\n \"name\": \"Cookie Clicker\",\n \"item\": \"https://cookie-clickers.io\"\n }\n ]\n }\n]",
+    "https://cookie-clickers.io/themes/cookie-clickers.io/rs/js/jquery-3.7.1.min.js",
+    "https://cookie-clickers.io/themes/cookie-clickers.io/rs/js/jquery.validate.min.js",
+    "https://cookie-clickers.io/themes/cookie-clickers.io/rs/js/vendor.min.js",
+    "https://cookie-clickers.io/themes/cookie-clickers.io/rs/js/footer.js",
+    "https://cookie-clickers.io/themes/cookie-clickers.io/rs/plugins/raty/jquery.raty.js"
+  ],
+  "stylesheets": [
+    "https://cookie-clickers.io/themes/cookie-clickers.io/rs/css/vendor.min.css",
+    "https://cookie-clickers.io/themes/cookie-clickers.io/rs/css/app.css",
+    "https://cookie-clickers.io/themes/cookie-clickers.io/rs/css/custom.css",
+    "https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap",
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "network": [
+    {
+      "url": "https://cookie-clickers.io/themes/cookie-clickers.io/rs/css/vendor.min.css",
+      "type": "link",
+      "size": 7185
+    },
+    {
+      "url": "https://cookie-clickers.io/themes/cookie-clickers.io/rs/css/app.css",
+      "type": "link",
+      "size": 9314
+    },
+    {
+      "url": "https://cookie-clickers.io/themes/cookie-clickers.io/rs/css/custom.css",
+      "type": "link",
+      "size": 1840
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap",
+      "type": "link",
+      "size": 1127
+    },
+    {
+      "url": "https://events.cookie-clickers.io/js/gm-tracker.js",
+      "type": "script",
+      "size": 0
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-R1CJZG3K3X",
+      "type": "script",
+      "size": 0
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/options/cookie-logo-f40x40.webp",
+      "type": "img",
+      "size": 1526
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/options/cookie-logo-f160x160.webp",
+      "type": "img",
+      "size": 8852
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/Marshmallow-Clicker-hx120.webp",
+      "type": "img",
+      "size": 3622
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/Cookie-Clicker-3-hx120.webp",
+      "type": "img",
+      "size": 6470
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/Goo-Goo-Gaga-Clicker-hx120.webp",
+      "type": "img",
+      "size": 9076
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/Cookie-Clicker-5-hx120.webp",
+      "type": "img",
+      "size": 4796
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/Idle-Hypermart-Empire-hx120.webp",
+      "type": "img",
+      "size": 5576
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/tap-rich-idle-hx120.webp",
+      "type": "img",
+      "size": 5844
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/HoleArena-hx120.webp",
+      "type": "img",
+      "size": 4998
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/FlipSpot-hx120.webp",
+      "type": "img",
+      "size": 3870
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/Supermarket-Simulator-hx120.webp",
+      "type": "img",
+      "size": 6002
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/CookieCrushChristmas3-hx120.webp",
+      "type": "img",
+      "size": 10018
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/kiwi-clicker-hx120.webp",
+      "type": "img",
+      "size": 6372
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/CookieDetectivegame-hx120.webp",
+      "type": "img",
+      "size": 5666
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/Rustlightgame-hx120.webp",
+      "type": "img",
+      "size": 9408
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/MutantGardenTycoongame-hx120.webp",
+      "type": "img",
+      "size": 6124
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/WormEscape-hx120.webp",
+      "type": "img",
+      "size": 4944
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/PotatoPeelerTycoon-hx120.webp",
+      "type": "img",
+      "size": 6408
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/StackTowerPro-hx120.webp",
+      "type": "img",
+      "size": 8736
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/MarbleMint-hx120.webp",
+      "type": "img",
+      "size": 4820
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/EveryLastGrain-hx120.webp",
+      "type": "img",
+      "size": 6740
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/game/LABUBUMERGECLICKERgame-hx120.webp",
+      "type": "img",
+      "size": 9594
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/options/cookie-logo-h32x32.webp",
+      "type": "img",
+      "size": 1192
+    },
+    {
+      "url": "https://cookie-clickers.io/themes/cookie-clickers.io/rs/js/jquery-3.7.1.min.js",
+      "type": "script",
+      "size": 32516
+    },
+    {
+      "url": "https://cookie-clickers.io/themes/cookie-clickers.io/rs/js/jquery.validate.min.js",
+      "type": "script",
+      "size": 8216
+    },
+    {
+      "url": "https://cookie-clickers.io/themes/cookie-clickers.io/rs/js/vendor.min.js",
+      "type": "script",
+      "size": 74043
+    },
+    {
+      "url": "https://cookie-clickers.io/themes/cookie-clickers.io/rs/js/footer.js",
+      "type": "script",
+      "size": 2522
+    },
+    {
+      "url": "https://events.cookie-clickers.io/api/v2/geo",
+      "type": "fetch",
+      "size": 0
+    },
+    {
+      "url": "https://cookie-clickers.io/cookie-clicker.embed",
+      "type": "iframe",
+      "size": 2166
+    },
+    {
+      "url": "https://cookie-clickers.io/themes/cookie-clickers.io/rs/imgs/sprite.svg#icon-caret",
+      "type": "css",
+      "size": 1964
+    },
+    {
+      "url": "https://cookie-clickers.io/themes/cookie-clickers.io/rs/plugins/raty/jquery.raty.js",
+      "type": "script",
+      "size": 3085
+    },
+    {
+      "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-R1CJZG3K3X&gtm=45je6cg1v9255508108za208zd9255508108xf1&_p=1797878960955&gcs=G101&gcd=13p3n3p2p5l1&npa=1&dma_cps=-&dma=1&cid=756428586.1797878961&frm=0&lps=1&ngs=1&pscdl=denied&rcb=0&sr=1280x720&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.108%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.108&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~124411062~125040403~125040411&sid=1797878961&sct=1&seg=0&dl=https%3A%2F%2Fcookie-clickers.io%2F&dr=https%3A%2F%2Fwww.google.com%2F&dt=Cookie%20Clicker&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=786",
+      "type": "fetch",
+      "size": 0
+    },
+    {
+      "url": "https://cookie-clickers.io/themes/cookie-clickers.io/rs/plugins/raty/images/star-on-big.png",
+      "type": "img",
+      "size": 1331
+    },
+    {
+      "url": "https://cookie-clickers.io/themes/cookie-clickers.io/rs/plugins/raty/images/star-off-big.png",
+      "type": "img",
+      "size": 1230
+    },
+    {
+      "url": "https://cookie-clickers.io/cache/data/image/options/cookie_favicon-m60x60.png",
+      "type": "other",
+      "size": 8957
+    },
+    {
+      "url": "https://www.google.com/favicon.ico?_=1.1797878964064",
+      "type": "fetch",
+      "size": 0
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?_=2.1797878964064",
+      "type": "fetch",
+      "size": 59179
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js?_=3.1797878964065",
+      "type": "fetch",
+      "size": 39531
+    },
+    {
+      "url": "https://static.doubleclick.net/instream/ad_status.js?_=4.1797878964066",
+      "type": "fetch",
+      "size": 329
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/id?_=5.1797878964067",
+      "type": "fetch",
+      "size": 0
+    },
+    {
+      "url": "https://events.cookie-clickers.io/api/v2/collect/gm",
+      "type": "fetch",
+      "size": 0
+    }
+  ],
+  "backendIndicators": {
+    "frameworks": [],
+    "apiResources": [
+      "https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap",
+      "https://events.cookie-clickers.io/api/v2/geo",
+      "https://events.cookie-clickers.io/api/v2/collect/gm"
+    ],
+    "serverHeaders": "Not directly readable from bookmarklet; inspect your own server logs or authorized network tools"
+  },
+  "storage": {
+    "local": [
+      "gm_consent",
+      "gm_cid",
+      "gm_consent_v",
+      "gm_sess"
+    ],
+    "session": [
+      "est_dur_gm_sess_id",
+      "est_dur_last_tick_ts",
+      "est_dur_env",
+      "est_dur_source",
+      "est_dur_accumulated_seconds"
+    ]
+  },
+  "cookies": [
+    "gm_geo",
+    " _ga_R1CJZG3K3X",
+    " _ga",
+    " gm_consent",
+    " _gm_cid"
+  ],
+  "globals": [
+    "0",
+    "window",
+    "self",
+    "document",
+    "name",
+    "location",
+    "customElements",
+    "history",
+    "navigation",
+    "locationbar",
+    "menubar",
+    "personalbar",
+    "scrollbars",
+    "statusbar",
+    "toolbar",
+    "status",
+    "closed",
+    "frames",
+    "length",
+    "top",
+    "opener",
+    "parent",
+    "frameElement",
+    "navigator",
+    "origin",
+    "external",
+    "screen",
+    "innerWidth",
+    "innerHeight",
+    "scrollX",
+    "pageXOffset",
+    "scrollY",
+    "pageYOffset",
+    "visualViewport",
+    "screenX",
+    "screenY",
+    "outerWidth",
+    "outerHeight",
+    "devicePixelRatio",
+    "onpagereveal",
+    "event",
+    "clientInformation",
+    "screenLeft",
+    "screenTop",
+    "styleMedia",
+    "onsearch",
+    "onappinstalled",
+    "onbeforeinstallprompt",
+    "onabort",
+    "onbeforeinput",
+    "onbeforematch",
+    "onbeforetoggle",
+    "onblur",
+    "oncancel",
+    "oncanplay",
+    "oncanplaythrough",
+    "onchange",
+    "onclick",
+    "onclose",
+    "oncommand",
+    "oncontentvisibilityautostatechange",
+    "oncontextlost",
+    "oncontextmenu",
+    "oncontextrestored",
+    "oncuechange",
+    "ondblclick",
+    "ondrag",
+    "ondragend",
+    "ondragenter",
+    "ondragleave",
+    "ondragover",
+    "ondragstart",
+    "ondrop",
+    "ondurationchange",
+    "onemptied",
+    "onended",
+    "onerror",
+    "onfocus",
+    "onformdata",
+    "oninput",
+    "oninvalid",
+    "onkeydown",
+    "onkeypress",
+    "onkeyup",
+    "onload",
+    "onloadeddata",
+    "onloadedmetadata",
+    "onloadstart",
+    "onmousedown",
+    "onmouseenter",
+    "onmouseleave",
+    "onmousemove",
+    "onmouseout",
+    "onmouseover",
+    "onmouseup",
+    "onmousewheel",
+    "onpause",
+    "onplay",
+    "onplaying",
+    "onprogress",
+    "onratechange",
+    "onreset",
+    "onresize",
+    "onscroll",
+    "onscrollend",
+    "onsecuritypolicyviolation",
+    "onseeked",
+    "onseeking",
+    "onselect",
+    "onslotchange",
+    "onstalled",
+    "onsubmit",
+    "onsuspend",
+    "ontimeupdate",
+    "ontoggle",
+    "onvolumechange",
+    "onwaiting",
+    "onwebkitanimationend",
+    "onwebkitanimationiteration",
+    "onwebkitanimationstart",
+    "onwebkittransitionend",
+    "onwheel",
+    "onauxclick",
+    "ongotpointercapture",
+    "onlostpointercapture",
+    "onpointerdown",
+    "onpointermove",
+    "onpointerup",
+    "onpointercancel",
+    "onpointerover",
+    "onpointerout",
+    "onpointerenter",
+    "onpointerleave",
+    "onselectstart",
+    "onselectionchange",
+    "onanimationcancel",
+    "onanimationend",
+    "onanimationiteration",
+    "onanimationstart",
+    "ontransitionrun",
+    "ontransitionstart",
+    "ontransitionend",
+    "ontransitioncancel",
+    "onbeforexrselect",
+    "onafterprint",
+    "onbeforeprint",
+    "onbeforeunload",
+    "onhashchange",
+    "onlanguagechange",
+    "onmessage",
+    "onmessageerror",
+    "onoffline",
+    "ononline",
+    "onpagehide",
+    "onpageshow",
+    "onpopstate",
+    "onrejectionhandled",
+    "onstorage",
+    "onunhandledrejection",
+    "onunload",
+    "isSecureContext",
+    "crossOriginIsolated",
+    "scheduler",
+    "performance",
+    "trustedTypes",
+    "crypto",
+    "indexedDB",
+    "localStorage",
+    "sessionStorage",
+    "alert",
+    "atob",
+    "blur",
+    "btoa",
+    "cancelAnimationFrame",
+    "cancelIdleCallback",
+    "captureEvents",
+    "clearInterval",
+    "clearTimeout",
+    "close",
+    "confirm",
+    "createImageBitmap",
+    "fetch",
+    "find",
+    "focus",
+    "getComputedStyle",
+    "getSelection",
+    "matchMedia",
+    "moveBy",
+    "moveTo",
+    "open",
+    "postMessage",
+    "print",
+    "prompt",
+    "queueMicrotask",
+    "releaseEvents",
+    "reportError",
+    "requestAnimationFrame",
+    "requestIdleCallback",
+    "requestResize",
+    "resizeBy",
+    "resizeTo",
+    "scroll",
+    "scrollBy",
+    "scrollTo",
+    "setInterval",
+    "setTimeout",
+    "stop",
+    "structuredClone",
+    "webkitCancelAnimationFrame",
+    "webkitRequestAnimationFrame",
+    "chrome",
+    "crashReport",
+    "cookieStore",
+    "ondevicemotion",
+    "ondeviceorientation",
+    "ondeviceorientationabsolute",
+    "onpointerrawupdate",
+    "caches",
+    "documentPictureInPicture",
+    "fetchLater",
+    "getScreenDetails",
+    "queryLocalFonts",
+    "showDirectoryPicker",
+    "showOpenFilePicker",
+    "showSaveFilePicker",
+    "originAgentCluster",
+    "viewport",
+    "onpageswap",
+    "credentialless",
+    "launchQueue",
+    "speechSynthesis",
+    "oninstallresult",
+    "onscrollsnapchange",
+    "onscrollsnapchanging",
+    "ongamepadconnected",
+    "ongamepaddisconnected",
+    "webkitRequestFileSystem",
+    "webkitResolveLocalFileSystemURL",
+    "gmConsent",
+    "gmConsentQ",
+    "dataLayer",
+    "gtag",
+    "GMWebTracker",
+    "themeurl",
+    "get_format_url",
+    "dir_theme",
+    "rateForFun",
+    "ratingJs",
+    "reply_to",
+    "reply_all",
+    "comment_vote",
+    "report_comment",
+    "load_comment",
+    "commentUpdateStatus",
+    "$",
+    "jQuery",
+    "Inputmask",
+    "default",
+    "Swiper",
+    "paging",
+    "runValidate",
+    "showSuccessMessage",
+    "resetFormDemo",
+    "copyToClipboard",
+    "requestFullScreen",
+    "cancelFullScreen",
+    "exitHandler",
+    "google_tag_data",
+    "google_tag_manager",
+    "onYouTubeIframeAPIReady",
+    "gaGlobal",
+    "i"
+  ]
+}
